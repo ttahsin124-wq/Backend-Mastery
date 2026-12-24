@@ -2,6 +2,15 @@
 
 > **In one minute:** Errors are normal, so plan them. Tell the **client** what they can fix, tell **yourself** (in logs) everything, and never mix the two. When something you depend on fails, fail in a small, controlled way.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Error হবেই, তাই আগে থেকে পরিকল্পনা রাখো। Client কে শুধু সেটুকু বলো যা সে ঠিক করতে পারে; বিস্তারিত রাখো নিজের log এ।
+
+Service নিজের error তোলে (`OutOfStock`), আর এক জায়গায় সেটা HTTP উত্তরে বদলানো হয়।
+
+`except Exception: pass` হলো আগুনের alarm বন্ধ করে ঘুমানো। সমস্যা যায় না, শুধু তুমি জানতে পারো না।
+</details>
+
 🎥 Video 16
 
 ## Two kinds of errors
