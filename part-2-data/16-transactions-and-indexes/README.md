@@ -110,6 +110,8 @@ EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM orders WHERE user_id = 5;
 
 Add optimistic locking to a `documents` table and show that the second of two editors is refused.
 
+Tried it yourself? → [Solution](../../solutions/16_optimistic_locking.py)
+
 ## Check yourself
 
 1. Why does `stock = stock - 1 WHERE stock > 0` need no separate lock?
