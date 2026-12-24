@@ -93,6 +93,8 @@ In PostgreSQL, workers take jobs safely with `SELECT ... FOR UPDATE SKIP LOCKED`
 
 Add a `run_after` time so that retries wait longer each time.
 
+Tried it yourself? → [Solution](../../solutions/29_run_after.py)
+
 ## Check yourself
 
 1. A worker crashes after sending an SMS but before marking the job done. What happens, and how do you prevent two SMS?
