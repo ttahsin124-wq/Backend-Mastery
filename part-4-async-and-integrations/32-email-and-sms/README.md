@@ -77,6 +77,8 @@ The provider may be slow or down, and that must not break the order. Use a job w
 
 Write a `TwilioSms` class for the interface. Test it with a fake client object, not with real SMS.
 
+Tried it yourself? → [Solution](../../solutions/32_twilio_sms.py)
+
 ## Check yourself
 
 1. Why does "প্রিয় গ্রাহক" cost more than "Dear customer" in a long message?
