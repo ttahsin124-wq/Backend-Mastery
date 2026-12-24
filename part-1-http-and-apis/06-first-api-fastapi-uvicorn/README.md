@@ -2,6 +2,15 @@
 
 > **In one minute:** **Uvicorn** is the server: it listens on a port and speaks HTTP. **FastAPI** is the framework: it decides which of your functions answers. They talk through a standard called **ASGI**, so either can be replaced.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**Uvicorn** হলো দোকানের দারোয়ান, যে দরজায় দাঁড়িয়ে request নেয়। **FastAPI** হলো ম্যানেজার, যে ঠিক করে কোন function উত্তর দেবে।
+
+`async def` ব্যবহার করবে শুধু যখন ভেতরের সব কাজ async। নিশ্চিত না হলে সাধারণ `def` লেখো, FastAPI নিজেই সামলে নেবে।
+
+প্রতিটি worker এর memory আলাদা। তাই গুরুত্বপূর্ণ data global variable এ রাখবে না, database এ রাখবে।
+</details>
+
 ## Who does what
 
 ```mermaid
