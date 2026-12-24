@@ -36,6 +36,22 @@ Run one with `python solutions/14_sql_queries.py`, or all with `python scripts/r
 | 33 | [QR code](33_qr_code.py) |
 | 34 | [Small eval](34_small_eval.py) |
 | 36 | [Trip saga](36_trip_saga.py) |
+| 42 | [New payment method](42_new_payment_method.py) |
+| 43 | [Overdue rule](43_overdue_rule.py) |
+| 44 | [Sliding-window limiter](44_sliding_window.py) |
+| 47 | [Log compaction](47_log_compaction.py) |
+| 48 | [School schema](48_school_schema.py) |
+| 49 | [GraphQL reviews](49_graphql_reviews.py) |
+| 50 | [gRPC Reserve](50_grpc_reserve.py) |
+| 51 | [Snapshots](51_snapshots.py) |
+| 52 | [Weighted hash ring](52_weighted_ring.py) |
+| 53 | [Count-min sketch](53_count_min_sketch.py) |
+| 54 | [Recovery codes](54_recovery_codes.py) |
+| 55 | [Re-encrypt all rows](55_reencrypt.py) |
+| 56 | [Refunds](56_refunds.py) |
+| 57 | [Slugify properties](57_slugify_properties.py) |
+| 60 | [Agent budget](60_agent_budget.py) |
+| 61 | [Resume an import](61_resume_import.py) |
 
 Lessons 07 and 17 have the answer inside the lesson. Lessons 00 and 41 have nothing to solve. The [final project's exercises](../capstone/README.md#exercises) have no solutions on purpose: they are your real test.
 
@@ -185,3 +201,90 @@ If it doesn't start, read the platform's log from the last line upwards. The usu
 - *Options:* a lock in Redis (faster), or a conditional UPDATE in PostgreSQL.
 - *Decision:* PostgreSQL. The seat and the order are in the same transaction, and a restart loses nothing.
 - *Price:* fewer attempts per second, which is why we need the waiting room.
+
+### Lesson 45
+
+1. **Notice:** the memory graph rises in a straight line and falls only at a restart. (Rising and then flat is normal.)
+2. **Limit the damage:** restart regularly (`--limit-max-requests` in Uvicorn), and set a memory limit. This is first aid, not the cure.
+3. **Narrow it down:** since which release? Does it grow with the requests, or also at night? With one endpoint?
+4. **Find it:** take a `tracemalloc` snapshot, send 1,000 requests, take another and compare. For a running process, `memray` or `py-spy` help.
+5. **Usual suspects:** a global `dict` or list; `@lru_cache(maxsize=None)`; clients or sessions that are never closed; tasks that never end; a growing queue.
+6. **Prove it:** a test that sends 5,000 requests and checks that memory stays flat. Then watch the graph for some days.
+
+### Lesson 46
+
+The app's log is empty, so the request never reached your code, or the connection broke around it.
+
+| Suspect | How to check |
+|---|---|
+| **The app closes idle connections earlier than the proxy** (most likely) | Compare the timeouts. Uvicorn's `--timeout-keep-alive` is 5 seconds by default; make it longer than the proxy's |
+| Deployments: a stopped server still gets requests | Do the 502s happen at release times? → lesson 26 |
+| A worker is killed (memory) | `dmesg`, exit code 137, restarts |
+| Too many connections waiting | `ss -s`, `--backlog`, CPU load |
+
+Read the *proxy's* error log first. "connection reset by peer" or "upstream prematurely closed" points to the first one.
+
+### Lesson 58
+
+**Orders were impossible for 12 minutes (12:00–12:12)**
+
+*Summary:* a migration created an index on `orders` and blocked all writes to the table.
+
+*Effect:* about 340 customers couldn't order. No data was lost. (Always give numbers.)
+
+*Timeline:* 12:00 deployment starts · 12:01 error rate 40% · 12:04 alert · 12:07 cause suspected in `pg_stat_activity` · 12:10 migration cancelled · 12:12 normal.
+
+*Why was it possible?*
+1. `CREATE INDEX` without `CONCURRENTLY` blocks writes.
+2. The review didn't notice: the test database has 1,000 rows, so it took no time there.
+3. Migrations had no `lock_timeout`, and could run at noon.
+
+*Went well:* the alert came by itself, and the cause was found quickly.
+
+| Action | Who | Until |
+|---|---|---|
+| A linter for dangerous migrations in CI (for example Squawk) | Nadia | Friday |
+| Set `lock_timeout = '5s'` for migrations | Karim | tomorrow |
+| Test database with a realistic size | Rahim | end of month |
+
+No sentence says "Rahim made a mistake".
+
+### Lesson 59
+
+After `kubectl delete pod`, a new pod with a new name appears within seconds: the Deployment wants three. With a wrong image name, `kubectl get pods` shows `ErrImagePull` or `ImagePullBackOff`, `describe` shows the reason under *Events*, and **the old pods keep working**, because of `maxUnavailable: 0`. `kubectl rollout undo deployment/api` brings back the old version.
+
+With `kind`, don't forget `kind load docker-image <name>`, or the cluster looks for your image on the internet.
+
+### Lesson 62
+
+An example ADR:
+
+> **ADR 3: PostgreSQL as the only database** (accepted, 2026-12-24)
+> **Situation:** we need orders, users and a simple search. Two developers, about 5,000 orders per month.
+> **Options:** PostgreSQL · MongoDB · PostgreSQL + Elasticsearch
+> **Decision:** only PostgreSQL. Its full-text search is enough for 10,000 products.
+> **Consequences:** one system to back up and understand. No typo tolerance. We look at this again above 500,000 products or when customers complain about the search.
+
+In your review, did you find anything? Most people find at least one unclear name and one missing error case in their own code after a day.
+
+### Lesson 63
+
+Typical answers for **Django**: easier are the admin panel, login, forms, migrations and one obvious way for everything. Harder are async, automatic API docs (you need an extra package), the number of files at the start, types, and leaving the ORM.
+
+For **Go**: easier are deployment (one file), concurrency, speed, start-up time and reading other people's code. Harder are validation, repeated `if err != nil`, no automatic docs, writing SQL mapping yourself and more lines in general.
+
+### Lesson 64
+
+**Load:** 50,000 orders a day, mostly in 4 hours → about 3.5 orders per second, perhaps 15 at the peak. Browsing is perhaps 100 times more: 350–1,500 reads per second. Riders: 2,000 × one position every 5 seconds = 400 small writes per second.
+
+**You need:**
+- One modular monolith, **one** PostgreSQL, Redis, object storage + CDN for photos
+- Menus in the cache (they change rarely)
+- An order **state machine** with conditional updates; idempotency keys for payments; outbox + worker for notifications
+- Rider positions in Redis geo, not in PostgreSQL
+- SSE or polling every 10 seconds for "where's my food?"
+- An offer to one rider with a time limit
+
+**You don't need:** Kafka, sharding, microservices, Kubernetes, a separate search engine. Write down *when* you would (for example ten cities).
+
+**Failures:** maps are down → show the address without a time. Payment is slow → the order waits as "pending". A restaurant doesn't answer in 5 minutes → call, then cancel and refund.
