@@ -2,6 +2,15 @@
 
 > **In one minute:** Docker packs your app together with everything it needs, so it runs the same everywhere. An **image** is the recipe's finished package; a **container** is one running copy.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Docker তোমার app কে তার সব দরকারি জিনিসসহ একটা box এ ভরে, তাই "আমার laptop এ তো চলে" সমস্যা অনেক কমে যায়।
+
+**Image** হলো তৈরি করা প্যাকেট, **container** হলো সেটা চালু অবস্থায়। Container মুছলে ভেতরের data ও যায়, তাই database এর জন্য **volume** লাগে।
+
+Container এর ভেতরে `localhost` মানে **সেই container নিজেই**। Database এ যেতে service এর নাম (`db`) লেখো। এটাই নতুনদের সবচেয়ে সাধারণ ভুল।
+</details>
+
 🎥 Video 31
 
 ## Container or virtual machine?
