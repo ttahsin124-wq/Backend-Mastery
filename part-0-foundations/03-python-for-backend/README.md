@@ -2,6 +2,13 @@
 
 > **In one minute:** You don't need all of Python. You need functions, dictionaries, classes, exceptions, type hints, decorators, context managers and `async`. FastAPI is built from exactly these.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Backend এর জন্য পুরো Python লাগে না। Function, dictionary, class, exception, type hint, decorator, `with`, `yield` আর `async` ভালো করে জানলেই চলবে, কারণ FastAPI এগুলো দিয়েই তৈরি।
+
+দুটো নিয়ম সবসময় মনে রেখো: টাকার হিসাবে কখনো `float` নয় (পয়সায় integer বা `Decimal`), আর সময় সবসময় **UTC** তে save করবে, শুধু দেখানোর সময় বাংলাদেশের সময়ে বদলাবে।
+</details>
+
 If you have never programmed, first spend two or three weeks on the [official Python tutorial](https://docs.python.org/3/tutorial/) (chapters 3 to 9). Then come back.
 
 ## The parts you will use every day
