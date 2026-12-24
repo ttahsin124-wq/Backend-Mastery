@@ -2,6 +2,15 @@
 
 > **In one minute:** "NoSQL" is a group of very different databases, each giving up something to be excellent at one thing. Start with PostgreSQL. Add another when you can name the exact problem it solves.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+NoSQL এক জিনিস নয়, অনেক রকম database এর একটা দল। প্রত্যেকটা একটা কাজে খুব ভালো, আর তার জন্য অন্য কিছু ছাড়ে।
+
+সহজ নিয়ম: **PostgreSQL দিয়ে শুরু করো।** অন্যটা তখনই যোগ করো যখন ঠিক কোন সমস্যার জন্য লাগছে তা বলতে পারো।
+
+**Eventual consistency:** Facebook এ like সংখ্যা এক ফোনে ১০, আরেকটায় ১১ দেখাল, একটু পরে মিলে গেল। Like এর জন্য ঠিক আছে, ব্যাংকের balance এর জন্য নয়।
+</details>
+
 ## The families
 
 | Family | Examples | Excellent at | Weak at |
