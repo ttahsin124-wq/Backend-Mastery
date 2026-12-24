@@ -2,6 +2,15 @@
 
 > **In one minute:** A good API is predictable. Nouns in the URL, HTTP methods for the verbs, correct status codes, and the same shape everywhere. Someone who knows one of your endpoints should be able to guess the next.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+ভালো API মানে একটা endpoint দেখেই পরেরটা আন্দাজ করা যায়। URL এ **বিশেষ্য** (`/orders`), কাজটা বোঝায় HTTP method।
+
+**Cursor pagination:** বইয়ে bookmark রাখার মতো, "শেষ যেটা দেখেছি তার পর থেকে দাও"। নতুন item এলেও কিছু দুবার আসে না।
+
+**Idempotency key:** bKash এ টাকা পাঠাতে গিয়ে net চলে গেলে আবার চাপলে যেন দুবার না কাটে। প্রতিটি কাজের একটা আলাদা নম্বর থাকে; একই নম্বর আবার এলে server পুরোনো ফলটাই ফেরত দেয়।
+</details>
+
 🎥 Video 11
 
 ## The pattern
