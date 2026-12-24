@@ -2,6 +2,18 @@
 
 > **In one minute:** Normal HTTP answers only when asked. For live updates, use **SSE** when only the server talks (notifications, progress, AI text) and **WebSockets** when both sides talk (chat, games).
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+সাধারণ HTTP তে জিজ্ঞেস না করলে উত্তর আসে না। Live খবরের জন্য:
+
+- **SSE:** রেডিওর মতো, শুধু server বলে। Notification, progress, AI এর লেখা।
+- **WebSocket:** ফোনের মতো, দুজনেই বলে। Chat, game।
+
+যেটা সবচেয়ে সহজে কাজ চালায় সেটাই নাও। অনেক সময় ৩০ সেকেন্ড পর পর জিজ্ঞেস করাই যথেষ্ট।
+
+দুটো server থাকলে এক server এর user অন্য server এর user কে দেখতে পায় না। মাঝখানে **Redis Pub/Sub** লাগে, যা সবার কাছে খবর পৌঁছে দেয়।
+</details>
+
 🎥 Video 26
 
 ## The options
