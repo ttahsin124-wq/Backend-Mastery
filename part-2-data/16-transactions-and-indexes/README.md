@@ -2,6 +2,15 @@
 
 > **In one minute:** A **transaction** makes several changes happen all together or not at all. **Locks** stop two users from destroying each other's work. An **index** makes finding rows fast, and makes writing a little slower.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**Transaction** মানে সব হবে, নয়তো কিছুই হবে না। এক account থেকে টাকা কেটে অন্যটায় যোগ হওয়ার মাঝে বিদ্যুৎ গেলেও টাকা হারাবে না।
+
+**শেষ ticket এর সমস্যা:** দুজন একসাথে দেখল ১টা বাকি, দুজনই কিনে ফেলল। সমাধান: দেখা আর কমানো **এক statement** এ করো, `SET stock = stock - 1 WHERE stock > 0`।
+
+**Index** হলো বইয়ের শেষের সূচিপত্র: খোঁজা দ্রুত হয়, কিন্তু নতুন কিছু লিখলে সূচিপত্রও বদলাতে হয়, তাই লেখা একটু ধীর।
+</details>
+
 🎥 Video 12
 
 ## Transactions: all or nothing
