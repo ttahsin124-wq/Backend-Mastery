@@ -2,6 +2,13 @@
 
 > **In one minute:** Servers usually have no mouse and no desktop. You control them by typing. Git remembers every version of your code and lets people work together.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Server এ সাধারণত mouse থাকে না, তাই command লিখে কাজ করতে হয়। **Git** হলো তোমার code এর time machine: প্রতিটি commit একটা ছবি, যেখানে পরে ফিরে যাওয়া যায়। **Branch** হলো আলাদা খাতায় চেষ্টা করা, ভালো হলে মূল খাতায় মেলানো (merge)।
+
+পাসওয়ার্ড বা API key কখনো commit কোরো না। ভুলে করে ফেললে শুধু ফাইল মুছলে হবে না, কারণ history তে থেকে যায়। সাথে সাথে key টা বদলে ফেলো।
+</details>
+
 ## The commands you need
 
 ```bash
