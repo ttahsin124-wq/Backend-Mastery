@@ -1,0 +1,16 @@
+# Only what the running project needs (used by the Dockerfile)
+fastapi[standard]~=0.168.4
+pydantic[email]~=2.14.4
+pydantic-settings~=2.16.4
+sqlalchemy~=2.1.10
+alembic~=1.20.1
+psycopg[binary]~=3.3.11
+pyjwt~=2.15.1
+pwdlib[argon2]~=0.4.2
+httpx2~=2.18.2
+tenacity~=9.2.1
+twilio~=9.14.1
+anthropic~=2.25.0
+reportlab~=5.2.0
+pypdf~=7.4.2
+structlog~=26.1.0

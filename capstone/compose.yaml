@@ -1,0 +1,48 @@
+# The whole system:  docker compose up --build
+# API: http://localhost:8000/docs    Caught emails: http://localhost:8025
+# The passwords here are for your own computer only.
+
+x-app: &app
+  build: .
+  environment: &environment
+    CERT_DATABASE_URL: postgresql+psycopg://app:app@db:5432/app
+    CERT_JWT_SECRET: ${CERT_JWT_SECRET:?Create a .env file first, see .env.example}
+    CERT_STORAGE_DIR: /srv/storage
+    CERT_SMTP_HOST: mail
+  volumes: ["files:/srv/storage"]
+
+services:
+  migrate: # changes the tables, then stops
+    <<: *app
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  worker:
+    <<: *app
+    command: ["python", "-m", "app.worker"]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+
+  db:
+    image: postgres:18
+    environment: { POSTGRES_USER: app, POSTGRES_PASSWORD: app, POSTGRES_DB: app }
+    volumes: ["pgdata:/var/lib/postgresql"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app"]
+      interval: 3s
+      retries: 20
+
+  mail: # catches every email, sends nothing to the real world
+    image: axllent/mailpit
+    ports: ["127.0.0.1:8025:8025"]
+
+volumes:
+  pgdata:
+  files:
