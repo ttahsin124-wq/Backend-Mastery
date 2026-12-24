@@ -2,6 +2,16 @@
 
 > **In one minute:** Routing maps **method + path** to one function. `GET /users` and `POST /users` are two different routes.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Routing মানে ঠিকানা দেখে চিঠি সঠিক টেবিলে পাঠানো। **Method + path** মিলে একটা ঠিকানা।
+
+- **Path parameter:** *কোনটা* চাই → `/users/42`
+- **Query parameter:** *কীভাবে* দেখতে চাই → `?status=paid&page=2`
+
+FastAPI উপর থেকে নিচে মেলায়। তাই `/users/me` অবশ্যই `/users/{user_id}` এর **আগে** লিখতে হবে।
+</details>
+
 🎥 Video 6
 
 ## The pieces of a URL
