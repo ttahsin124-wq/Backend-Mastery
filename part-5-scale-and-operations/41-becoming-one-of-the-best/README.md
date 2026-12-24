@@ -65,6 +65,8 @@ Free online: the [FastAPI documentation](https://fastapi.tiangolo.com), [Postgre
 
 Data and databases · platform and reliability · security · AI engineering · payments and finance · high-performance systems (learn **Go** or **Rust** as a second language).
 
+[Part 6](../../part-6-deep-dives/42-solid-and-design-patterns/README.md) of this course opens each of these doors a little, so you can see which one you like.
+
 Go broad first, then deep in one. That shape is called a "T-shaped" engineer.
 
 ## Last exercise
