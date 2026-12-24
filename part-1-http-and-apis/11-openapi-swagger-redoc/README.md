@@ -2,6 +2,13 @@
 
 > **In one minute:** **OpenAPI** is a standard file that describes your whole API. **Swagger UI** turns that file into a page where you can try requests. **ReDoc** turns the same file into clean reading documentation. FastAPI makes all three for you.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**OpenAPI** হলো তোমার API এর পূর্ণ বিবরণ লেখা একটা ফাইল। **Swagger UI** (`/docs`) সেই ফাইল দেখে এমন পাতা বানায় যেখানে চেষ্টা করে দেখা যায়। **ReDoc** (`/redoc`) একই ফাইল থেকে পড়ার জন্য সুন্দর পাতা বানায়।
+
+FastAPI type hint দেখে নিজেই ফাইলটা বানায়। কিন্তু কোন কোন **error** হতে পারে, সেটা তোমাকেই `responses=` দিয়ে লিখতে হবে।
+</details>
+
 🎥 Video 29
 
 ```mermaid
