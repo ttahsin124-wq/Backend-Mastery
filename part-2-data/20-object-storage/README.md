@@ -77,6 +77,8 @@ Run an S3-compatible server on your own computer with Docker and use the `boto3`
 
 Extend the example so the signed URL also fixes the maximum file size.
 
+Tried it yourself? → [Solution](../../solutions/20_signed_max_size.py)
+
 ## Check yourself
 
 1. Why is a presigned URL safer than giving the client your storage password?
