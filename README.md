@@ -1,6 +1,6 @@
 # Backend Mastery
 
-Backend engineering from zero to advanced, with Python and FastAPI. 42 short lessons in simple English with a Bangla explanation (বাংলা ব্যাখ্যা) in each, runnable code, solutions to the exercises, and one complete final project.
+Backend engineering from zero to advanced, with Python and FastAPI. 65 short lessons in simple English with a Bangla explanation (বাংলা ব্যাখ্যা) in each, runnable code, solutions to the exercises, and one complete final project.
 
 **New here?** Start with [00 · How to use this course](part-0-foundations/00-how-to-use-this-course/README.md), then follow [ROADMAP.md](ROADMAP.md).
 
@@ -12,7 +12,7 @@ Backend engineering from zero to advanced, with Python and FastAPI. 42 short les
 | a command or some syntax | [CHEATSHEET.md](CHEATSHEET.md) |
 | an idea | the "In one minute" box at the top of that lesson, or the Bangla box below it |
 | how to solve an exercise | [solutions](solutions/README.md) (try it yourself first!) |
-| which lesson has a tool | [Find a tool](#find-a-tool) below |
+| which lesson has a topic | [INDEX.md](INDEX.md), every topic from A to Z |
 
 ## Quick start
 
@@ -83,10 +83,36 @@ Needs Python 3.11 or newer. No paid account, database server or API key is neede
 - [40 System design](part-5-scale-and-operations/40-system-design/README.md)
 - [41 Becoming one of the best](part-5-scale-and-operations/41-becoming-one-of-the-best/README.md)
 
+### Part 6 · Deep dives
+After the final project, or when you need one of them. Any order.
+- [42 SOLID and design patterns](part-6-deep-dives/42-solid-and-design-patterns/README.md)
+- [43 Clean architecture and domain-driven design](part-6-deep-dives/43-clean-architecture-and-ddd/README.md)
+- [44 Data structures and algorithms for backend](part-6-deep-dives/44-data-structures-and-algorithms/README.md)
+- [45 Operating systems for backend](part-6-deep-dives/45-operating-systems/README.md)
+- [46 Networking in depth: proxies, load balancers, CDN, TLS](part-6-deep-dives/46-networking-in-depth/README.md)
+- [47 Inside the database](part-6-deep-dives/47-database-internals/README.md)
+- [48 Data modelling in real projects](part-6-deep-dives/48-data-modelling/README.md)
+- [49 GraphQL](part-6-deep-dives/49-graphql/README.md)
+- [50 gRPC and Protocol Buffers](part-6-deep-dives/50-grpc/README.md)
+- [51 Event-driven systems: Kafka, CQRS, event sourcing, CDC](part-6-deep-dives/51-event-driven-systems/README.md)
+- [52 Distributed algorithms you should recognise](part-6-deep-dives/52-distributed-algorithms/README.md)
+- [53 Probabilistic and geo data structures](part-6-deep-dives/53-probabilistic-and-geo/README.md)
+- [54 OAuth in code, SSO, MFA and scopes](part-6-deep-dives/54-enterprise-login/README.md)
+- [55 Encryption and keys](part-6-deep-dives/55-encryption-and-keys/README.md)
+- [56 Payments and ledgers](part-6-deep-dives/56-payments-and-ledgers/README.md)
+- [57 Advanced testing: property-based, contract, load, chaos](part-6-deep-dives/57-advanced-testing/README.md)
+- [58 Reliability, incidents and disaster recovery](part-6-deep-dives/58-reliability-and-incidents/README.md)
+- [59 Kubernetes, infrastructure as code and cloud basics](part-6-deep-dives/59-kubernetes-and-iac/README.md)
+- [60 AI backends: agents, tools and MCP](part-6-deep-dives/60-ai-agents-and-mcp/README.md)
+- [61 Files, batches and data pipelines](part-6-deep-dives/61-batch-and-data-pipelines/README.md)
+- [62 Working in a team: reviews, commits, versions, documentation](part-6-deep-dives/62-working-in-a-team/README.md)
+- [63 Other frameworks and languages](part-6-deep-dives/63-frameworks-and-languages/README.md)
+- [64 Ten more system designs](part-6-deep-dives/64-more-system-designs/README.md)
+
 ### Final project
 **[Certificate API](capstone/README.md)**: users, login, PostgreSQL, watermarked PDFs, email, SMS, AI, a background worker, tests, Docker and CI, all in one real application.
 
-More: [PROJECTS.md](PROJECTS.md) · [INTERVIEW_QUESTIONS.md](INTERVIEW_QUESTIONS.md)
+More: [INDEX.md](INDEX.md) · [RESOURCES.md](RESOURCES.md) · [PROJECTS.md](PROJECTS.md) · [INTERVIEW_QUESTIONS.md](INTERVIEW_QUESTIONS.md)
 
 ## Find a tool
 
@@ -138,4 +164,4 @@ This course follows the playlist [Backend from first principles](https://youtube
 | 30 Webhooks | 30 |
 | 31 DevOps | 38, 39 |
 
-Lessons with no separate video: 02, 03, 04, 06, 17, 32, 33, 34, 36, 40.
+Lessons with no separate video: 02, 03, 04, 06, 17, 32, 33, 34, 36, 40, and all of Part 6.
