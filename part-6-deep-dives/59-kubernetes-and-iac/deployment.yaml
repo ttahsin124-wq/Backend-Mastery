@@ -1,0 +1,69 @@
+# The API of the final project, with the parts people often forget.
+# Also needed for a complete system: the worker as a second Deployment, a Job for the
+# migrations, and storage that both can reach (object storage, lesson 20).
+# kubectl create secret generic certificate-api --from-env-file=prod.env
+# kubectl apply -f deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  labels: { app: certificate-api }
+spec:
+  replicas: 3
+  selector:
+    matchLabels: { app: certificate-api }
+  strategy:
+    rollingUpdate: { maxUnavailable: 0, maxSurge: 1 } # never fewer than 3
+  template:
+    metadata:
+      labels: { app: certificate-api }
+    spec:
+      terminationGracePeriodSeconds: 40
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        seccompProfile: { type: RuntimeDefault }
+      containers:
+        - name: api
+          image: ghcr.io/your-name/certificate-api:1.0.0 # a fixed version, not "latest"
+          ports: [{ containerPort: 8000 }]
+          envFrom: [{ secretRef: { name: certificate-api } }]
+          startupProbe: # a slow start gets up to 60 seconds
+            httpGet: { path: /health/live, port: 8000 }
+            periodSeconds: 2
+            failureThreshold: 30
+          readinessProbe: # may I get traffic?
+            httpGet: { path: /health/ready, port: 8000 }
+            periodSeconds: 5
+          livenessProbe: # am I alive? (never ask the database here)
+            httpGet: { path: /health/live, port: 8000 }
+            periodSeconds: 10
+          lifecycle:
+            preStop:
+              exec: { command: ["sleep", "5"] } # let the traffic move away first
+          resources:
+            requests: { cpu: 100m, memory: 256Mi }
+            limits: { memory: 512Mi }
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: ["ALL"] }
+          volumeMounts: [{ name: tmp, mountPath: /tmp }]
+      volumes: [{ name: tmp, emptyDir: {} }]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api
+spec:
+  selector: { app: certificate-api }
+  ports: [{ port: 80, targetPort: 8000 }]
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: api
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels: { app: certificate-api }
