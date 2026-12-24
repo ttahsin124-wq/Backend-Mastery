@@ -84,6 +84,8 @@ Good: read often, changed rarely, expensive to compute. Bad: different for every
 
 Add a `GET /top-products` endpoint cached for 30 seconds, and clear it when a sale is made.
 
+Tried it yourself? → [Solution](../../solutions/18_top_products.py)
+
 ## Check yourself
 
 1. Why add randomness to a TTL?
