@@ -75,6 +75,24 @@ If you've never programmed, first take 2–3 weeks for basic Python.
 - [ ] Change it using its exercises
 - [ ] Build **your own** project from [PROJECTS.md](PROJECTS.md) and deploy it
 
+## After that · Deep dives (Part 6)
+
+Don't read them all in a row. Choose what your project or your job needs.
+
+| Your goal | Lessons |
+|---|---|
+| **Job interviews** | 44, 47, 52, 64, then 42 |
+| **Cleaner code in larger projects** | 42, 43, 62, 57 |
+| **Databases and data** | 47, 48, 61, 51 |
+| **Payments and finance** | 56, 55, 48, 57 |
+| **Security** | 54, 55, 48 |
+| **Platform, DevOps, SRE** | 45, 46, 58, 59 |
+| **AI engineering** | 60, 61, 53 |
+| **Large systems** | 51, 52, 53, 64, 50, 49 |
+| **A second framework or language** | 63 |
+
+**Checkpoint:** explain three of them to somebody else, and use at least one in your own project.
+
 ## If you have little time
 
 The core that every backend job needs: **01, 04, 05, 06, 08, 09, 10, 12, 13, 14, 15, 16, 21, 22, 23, 24, 38, 39**. Come back for the rest.
