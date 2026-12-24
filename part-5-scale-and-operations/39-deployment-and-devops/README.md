@@ -86,6 +86,8 @@ Old and new versions run **together** for a while, so database changes must work
 
 Deploy your API from lesson 06 to a free or cheap platform and open it from your phone.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-39)
+
 ## Check yourself
 
 1. The release made errors rise. First step?
