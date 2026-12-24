@@ -1,0 +1,43 @@
+[project]
+name = "backend-mastery"
+version = "1.0.0"
+description = "Backend engineering from zero to advanced, with Python and FastAPI"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["part-3-production-quality/24-testing", "capstone/tests"]
+pythonpath = ["capstone"]
+addopts = "-ra"
+
+[tool.coverage.run]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC", "S"]
+ignore = [
+    "S101", # assert is used on purpose in examples and tests
+    "S311", # `random` is fine for waiting times
+    "S603", # lesson 26 starts a server on purpose
+    "S105", # fake passwords and names like "token"
+    "S106",
+    "E501", # the formatter decides about line length
+]
+
+[tool.mypy]
+mypy_path = "capstone"
+packages = ["app"]
+plugins = ["pydantic.mypy"]
+check_untyped_defs = true
+
+[[tool.mypy.overrides]]
+module = ["reportlab.*", "twilio.*"]
+ignore_missing_imports = true
