@@ -110,6 +110,8 @@ This bug is called **BOLA** (or IDOR), and it is number one on OWASP's API list.
 
 Add refresh tokens with rotation: each can be used once, and using an old one cancels them all.
 
+Tried it yourself? → [Solution](../../solutions/22_refresh_tokens.py)
+
 ## Check yourself
 
 1. A colleague puts the user's phone number in a JWT "because it's encrypted". What do you say?
