@@ -2,6 +2,15 @@
 
 > **In one minute:** The same code runs on your laptop, in testing and in production. Everything that differs (addresses, passwords, switches) comes from **outside** the code. **Pydantic Settings** reads it, checks it, and refuses to start if something is missing.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+একই code তোমার laptop এ, test এ আর আসল server এ চলে। যা বদলায় (database এর ঠিকানা, password) তা code এর **বাইরে** থাকে।
+
+**Pydantic Settings** শুরুতেই সব পরীক্ষা করে। কিছু বাদ থাকলে app চালুই হবে না। রাত ৩টায় customer এর সামনে ভাঙার চেয়ে এটা অনেক ভালো।
+
+`.env` ফাইল কখনো Git এ দেবে না। তার বদলে শুধু নামগুলো দিয়ে `.env.example` দাও।
+</details>
+
 🎥 Video 17
 
 ## What is configuration?
