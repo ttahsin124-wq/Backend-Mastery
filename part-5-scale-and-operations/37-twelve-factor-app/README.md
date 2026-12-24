@@ -42,6 +42,8 @@ The original is from 2011. Today people usually add: **API first** (design the c
 
 Give one of your own GitHub projects a mark for each factor: ✅, ⚠️ or ❌. Fix the worst one.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-37)
+
 ## Check yourself
 
 1. Which factor is broken when the test version was built separately from the production version?
