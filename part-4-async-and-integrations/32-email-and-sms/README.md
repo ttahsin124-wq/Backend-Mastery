@@ -2,6 +2,15 @@
 
 > **In one minute:** You don't send SMS yourself. You call a **gateway** company's API or SDK. Hide each provider behind your own small interface, so you can change companies, test for free, and have a backup.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+নিজে SMS পাঠানো যায় না, একটা **gateway** কোম্পানির API ব্যবহার করতে হয়। কোম্পানির code সরাসরি সব জায়গায় লিখবে না, নিজের একটা ছোট interface এর পেছনে রাখো। তাহলে কোম্পানি বদলালেও শুধু এক জায়গা বদলাবে।
+
+**খরচের কথা:** ইংরেজি SMS এ ১৬০ অক্ষর ধরে, কিন্তু একটা বাংলা অক্ষর বা emoji থাকলেই মাত্র ৭০। তাই বাংলা SMS এ টাকা বেশি লাগতে পারে।
+
+"Accepted" মানে gateway নিয়েছে, customer পেয়েছে তা নয়।
+</details>
+
 ## The most important design decision
 
 ```python
