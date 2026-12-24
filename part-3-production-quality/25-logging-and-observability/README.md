@@ -2,6 +2,17 @@
 
 > **In one minute:** When something breaks at night, you can't attach a debugger to production. **Logs** tell what happened, **metrics** tell how much and how often, **traces** tell where the time went. **structlog** writes logs that a computer can search.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+আসল server এ বসে `print` দিয়ে খোঁজা যায় না। তিনটা জিনিস সাহায্য করে:
+
+- **Metrics:** জ্বর আছে কিনা (কত error, কত ধীর)
+- **Traces:** ব্যথা কোথায় (কোন ধাপে সময় গেল)
+- **Logs:** কারণ কী (ঠিক কী ঘটেছিল)
+
+**structlog** এ বাক্য নয়, data লেখো, তাহলে পরে খোঁজা যায়। প্রতিটি লাইনে **request id** থাকলে হাজার লাইনের মধ্যে এক জনের পুরো গল্পটা আলাদা করা যায়। Password বা token কখনো log এ লিখবে না।
+</details>
+
 🎥 Video 18
 
 ## The three signals
