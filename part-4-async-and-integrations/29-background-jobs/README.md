@@ -23,7 +23,7 @@ flowchart LR
 |---|---|
 | FastAPI `BackgroundTasks` | Tiny work that may be **lost** if the server restarts |
 | **Celery** | The classic Python choice: many features, more setup |
-| Dramatiq, RQ, Taskiq, ARQ | Smaller alternatives |
+| Dramatiq, RQ, Taskiq | Smaller alternatives (ARQ also appears in older tutorials, but it is in maintenance-only mode) |
 | A PostgreSQL table | Surprisingly good at moderate scale, no new server |
 | Temporal | Long processes with many steps |
 
