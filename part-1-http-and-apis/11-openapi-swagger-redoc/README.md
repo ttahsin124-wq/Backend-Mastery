@@ -74,6 +74,8 @@ Hiding docs is tidiness, not security. Every endpoint still needs its own checks
 
 Take your API from lesson 06. Add tags, summaries, examples and a documented 404. Compare `/docs` before and after.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-11)
+
 ## Check yourself
 
 1. What is the relationship between Swagger UI and OpenAPI?
