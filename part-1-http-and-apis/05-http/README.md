@@ -99,6 +99,8 @@ Methods, headers and status codes mean the same in all three. **HTTPS** is HTTP 
 
 Using `curl -i`, find a real URL for each of these codes: 200, 301, 404. Explain the headers you see.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-05)
+
 ## Check yourself
 
 1. A client sends valid JSON, but `age` is `-5`. Which status code?
