@@ -2,6 +2,15 @@
 
 > **In one minute:** Making a PDF is one job, and changing an existing one is another. **ReportLab** draws new pages. **pypdf** reads, joins, stamps and locks existing ones. A watermark is just another PDF page laid over (or under) yours.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**ReportLab** নতুন PDF আঁকে, **pypdf** তৈরি PDF বদলায়। Watermark হলো আরেকটা স্বচ্ছ পাতা, যেটা আসল পাতার উপরে বা নিচে বসানো হয়।
+
+প্রতিটি কপিতে যার কাছে যাচ্ছে তার নাম দিলে, ফাঁস হলে বোঝা যায় কার কপি। কিন্তু watermark প্রমাণ নয়, চেষ্টা করলে মুছে ফেলা যায়। আসল কিনা প্রমাণ করতে লাগে digital signature বা QR দিয়ে যাচাইয়ের পাতা।
+
+PDF বানানো ভারী হিসাবের কাজ, তাই background job এ করো। বাংলা লেখার জন্য আলাদা font আর যুক্তাক্ষর ঠিকমতো বসানোর ব্যবস্থা লাগে।
+</details>
+
 ## Which tool?
 
 | Need | Tool |
