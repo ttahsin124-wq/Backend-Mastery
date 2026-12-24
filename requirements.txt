@@ -1,0 +1,38 @@
+# Everything for the lessons and the final project.
+# Tested together in December 2026. Python 3.11 or newer.
+
+# Web
+fastapi[standard]~=0.168.4      # includes Uvicorn and the `fastapi` command
+uvicorn~=0.58.0
+pydantic[email]~=2.14.4
+pydantic-settings~=2.16.4
+
+# Database
+sqlalchemy~=2.1.10
+alembic~=1.20.1
+psycopg[binary]~=3.3.11         # PostgreSQL driver
+
+# Security
+pyjwt~=2.15.1
+pwdlib[argon2]~=0.4.2
+
+# Talking to other services
+httpx2~=2.18.2                  # the continuation of HTTPX (see lesson 28)
+tenacity~=9.2.1
+twilio~=9.14.1
+anthropic~=2.25.0
+
+# Documents
+reportlab~=5.2.0
+pypdf[crypto]~=7.4.2
+
+# Logs, metrics, cache
+structlog~=26.1.0
+prometheus-client~=0.27.0
+fakeredis~=2.42.0
+
+# Quality
+pytest~=9.2.0
+pytest-cov~=7.1.0
+ruff~=0.17.8
+mypy~=2.5.0
