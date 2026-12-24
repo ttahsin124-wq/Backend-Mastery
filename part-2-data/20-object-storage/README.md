@@ -2,6 +2,15 @@
 
 > **In one minute:** Put photos, videos and PDFs in **object storage** (like Amazon S3), not in your database or on the server's disk. Store only the file's *key* in the database.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+ছবি, video, PDF রাখবে object storage এ (যেমন S3)। Database এ রাখবে শুধু ফাইলের ঠিকানা (**key**)।
+
+**Presigned URL** হলো সীমিত সময়ের gate pass: "এই একটা ঘরে, এই একটা কাজে, ৫ মিনিটের জন্য ঢুকতে পারবে"। এতে বড় ফাইল তোমার server এর উপর দিয়ে যায় না।
+
+File এর নাম বা extension বিশ্বাস কোরো না, user যা খুশি লিখতে পারে। ভেতরের প্রথম কয়েকটা byte দেখো, আর নামটা নিজে বানাও।
+</details>
+
 🎥 Videos 24–25
 
 ## Why not the server's disk?
