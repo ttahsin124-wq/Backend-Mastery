@@ -2,6 +2,15 @@
 
 > **In one minute:** System design is choosing between options and explaining the price of each. There is no perfect answer. A good engineer says "I choose A, because of this requirement, and I accept this disadvantage".
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+System design এ একটাই সঠিক উত্তর নেই। ভালো engineer বলে: "আমি A নিলাম, এই কারণে, আর এই অসুবিধাটা মেনে নিলাম"।
+
+সবসময় এই ক্রমে যাও: আগে **প্রশ্ন** করো (কত user, কত দ্রুত), তারপর হিসাব, API, data, সহজ ছবি, তারপর দুর্বল জায়গা ঠিক করো।
+
+ছোট হিসাব: দিনে ১ কোটি request মানে গড়ে সেকেন্ডে প্রায় ১০০। শুনতে বড় লাগলেও একটা ভালো PostgreSQL দিয়ে শুরু করা যায়।
+</details>
+
 ## A method that always works
 
 1. **Requirements.** What must it do? How many users? How fast? What may never go wrong? *Ask before drawing.*
