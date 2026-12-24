@@ -2,6 +2,15 @@
 
 > **In one minute:** A cache keeps the answer to an expensive question so you needn't ask again. Reading it is easy. Knowing **when the saved answer is no longer true** is the hard part.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Cache হলো বারবার লাগা জিনিস হাতের কাছে রাখা। প্রতিবার গুদামে না গিয়ে টেবিলে রাখা কপি দেখা।
+
+কঠিন অংশ হলো কপিটা **কখন পুরোনো হয়ে গেল** বোঝা। দুটো নিয়ম: সবসময় মেয়াদ (**TTL**) দাও, আর আসল data বদলালে কপিটা মুছে দাও।
+
+**Stampede:** জনপ্রিয় কপির মেয়াদ শেষ, আর ১০০০ জন একসাথে গুদামে দৌড়াল। সমাধান: একজন যাবে, বাকিরা অপেক্ষা করবে।
+</details>
+
 🎥 Video 13
 
 ## Where caches live
