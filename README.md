@@ -1,6 +1,6 @@
 # Backend Mastery
 
-Backend engineering from zero to advanced, with Python and FastAPI. 42 short lessons in simple English, runnable code, and one complete final project.
+Backend engineering from zero to advanced, with Python and FastAPI. 42 short lessons in simple English with a Bangla explanation (বাংলা ব্যাখ্যা) in each, runnable code, solutions to the exercises, and one complete final project.
 
 **New here?** Start with [00 · How to use this course](part-0-foundations/00-how-to-use-this-course/README.md), then follow [ROADMAP.md](ROADMAP.md).
 
@@ -10,7 +10,8 @@ Backend engineering from zero to advanced, with Python and FastAPI. 42 short les
 |---|---|
 | what a word means | [GLOSSARY.md](GLOSSARY.md) |
 | a command or some syntax | [CHEATSHEET.md](CHEATSHEET.md) |
-| an idea | the "In one minute" box at the top of that lesson |
+| an idea | the "In one minute" box at the top of that lesson, or the Bangla box below it |
+| how to solve an exercise | [solutions](solutions/README.md) (try it yourself first!) |
 | which lesson has a tool | [Find a tool](#find-a-tool) below |
 
 ## Quick start
