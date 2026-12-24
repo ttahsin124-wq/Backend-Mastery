@@ -4,40 +4,68 @@ Short meanings of words that appear again and again. The number is the lesson.
 
 - **ACID** (16): four promises of a transaction: atomic, consistent, isolated, durable.
 - **Adapter** (32): your own small interface around somebody else's service.
+- **ADR** (62): a short note about one decision and its reasons.
+- **Agent** (60): a loop in which an AI model chooses tools until the task is done.
+- **Aggregate** (43): objects that are changed only together, through one root.
 - **API** (01): the agreed way for programs to talk to each other.
 - **ASGI** (06): the standard between Python web servers and async frameworks.
+- **Audit log** (48): a list of who changed what and when, which only grows.
 - **Authentication** (22): who are you?
 - **Authorization** (22): are you allowed?
 - **Backoff** (28): waiting longer after each failed try.
 - **Backpressure** (31): slowing down or refusing when the receiver can't keep up.
+- **Big O** (44): how much the work grows when the data grows.
+- **Bloat** (47): space in a table that is used by dead rows.
+- **Bloom filter** (53): says "definitely not" or "maybe".
 - **BOLA / IDOR** (22): seeing someone else's object by changing an id.
 - **Bottleneck** (35): the part that limits everything.
+- **Bounded context** (43): a border inside which each word has one meaning.
 - **Broker** (29): the program that holds messages between sender and worker.
+- **Burn rate** (58): how fast the error budget is being used.
 - **Cache** (18): a saved answer, used again.
 - **CAP** (17): when the network breaks, choose fresh data or an answer.
+- **CDC** (51): reading every change from the database's log.
+- **CDN** (46): servers near the users that keep copies of your files.
+- **Chaos engineering** (57): breaking something on purpose to learn from it.
 - **CI/CD** (39): testing and releasing automatically.
 - **Circuit breaker** (28): stops calling a service that keeps failing.
 - **Connection pool** (15): open connections that are used again and again.
+- **Consistent hashing** (52): dividing keys so that few of them move when a server is added.
+- **Consumer group** (51): readers that share the partitions of a topic.
 - **Container** (38): a running program packed with everything it needs.
 - **CORS** (05): browser rules about which websites may read your API.
+- **CQRS** (51): separate models for writing and for reading.
 - **CRUD**: create, read, update, delete.
 - **CSRF** (23): another site makes the user's browser act for them.
 - **Cursor** (10): "the last item I saw", used to get the next page.
+- **DataLoader** (49): collects many small questions into one.
 - **Dead-letter queue** (29): the place for jobs that keep failing.
 - **Deadlock** (16): two transactions wait for each other forever.
 - **Dependency injection** (12): a function asks for what it needs instead of creating it.
 - **DNS** (02): turns names into IP addresses.
+- **Double entry** (56): every movement of money is written twice and sums to zero.
+- **Drift** (59): reality is different from what the code describes.
 - **Embedding** (34): text as numbers, so similar meanings are close.
 - **Endpoint**: one method + path of an API.
+- **Envelope encryption** (55): data keys are encrypted by a master key.
+- **Error budget** (58): the amount of failure that the target allows.
 - **Event loop** (27): runs many waiting tasks in one thread.
+- **Event sourcing** (51): the events are the truth, the state is calculated.
 - **Eventual consistency** (17): copies may differ for a moment, then agree.
+- **Fencing token** (52): an increasing number that makes an expired lock harmless.
+- **File descriptor** (45): the number of an open file or connection.
 - **Fixture** (24): prepared things for a test.
 - **Foreign key** (14): a column that points to a row in another table.
+- **Geohash** (53): a short text code for a cell on the map.
 - **GIL** (27): lets only one thread run Python code at a time in standard Python.
+- **GitOps** (59): the servers follow what is written in Git.
 - **Graceful shutdown** (26): finish the work, then stop.
+- **GraphQL** (49): the client asks for exactly the fields it wants.
 - **gRPC** (36): fast calls between services with a strict schema.
 - **Hash** (22): one-way transformation of data.
+- **Hexagonal architecture** (43): rules in the middle, technology outside.
 - **HMAC** (30): a signature made with a shared secret.
+- **HyperLogLog** (53): estimates how many different items there are.
 - **Idempotent** (05): doing it twice has the same result as doing it once.
 - **Index** (16): makes finding rows fast.
 - **Injection** (23): data that is treated as a command.
@@ -45,40 +73,66 @@ Short meanings of words that appear again and again. The number is the lesson.
 - **Isolation level** (16): how much a transaction sees of others.
 - **Jitter** (28): randomness added to waiting times.
 - **JWT** (22): a signed token. Everyone can read it, nobody can change it.
+- **KMS** (55): a service that keeps master keys and never gives them out.
+- **Kubernetes** (59): keeps the number of containers running that you asked for.
+- **Lag** (47, 51): how far a replica or reader is behind.
 - **Latency** (35): time for one request.
+- **Lease** (64): a right that ends by itself if it isn't renewed.
 - **Liveness / readiness** (13): is it alive? / can it take traffic?
 - **Load balancer** (35): spreads requests over servers.
+- **MCP** (60): a standard for connecting tools to AI apps.
 - **Middleware** (12): code around every request.
 - **Migration** (15): a saved step that changes the database structure.
 - **Mock / fake / stub** (24): replacements used in tests.
+- **mTLS** (46): both sides show a certificate.
+- **Multi-tenancy** (48): many customers in one system, separated from each other.
+- **MVCC** (47): old versions of rows stay, so readers don't wait.
 - **N+1** (15): one query for the list and one more for each item.
 - **Normalization** (14): storing each fact once.
 - **Observability** (25): understanding the inside from logs, metrics and traces.
+- **OOM killer** (45): Linux ends a process when memory is gone.
 - **OpenAPI** (11): the standard description of an HTTP API.
 - **ORM** (15): tables as classes.
 - **Outbox** (36): saving a message in the same transaction as the data.
 - **p95** (25): 95% of requests are at least this fast.
+- **PKCE** (54): makes a stolen OAuth code useless.
 - **Port** (02): a numbered door on a computer.
+- **Postmortem** (58): what happened, why it was possible, what we change.
 - **Presigned URL** (20): a link that allows one action for a short time.
 - **Prompt injection** (34): text that tries to give an AI new instructions.
+- **Property-based test** (57): you give the rule, the computer looks for a counterexample.
+- **Quorum** (52): enough servers agree, usually more than half.
 - **Race condition** (16, 27): the result depends on who is faster.
+- **Raft** (52): how servers elect a leader and agree on one order.
 - **RAG** (34): search first, then let the AI answer from what was found.
 - **Rate limit** (23): the most requests allowed in a time.
+- **Reconciliation** (56): comparing your books with somebody else's.
 - **Replica** (35): a copy of the database for reading.
 - **Reverse proxy** (39): the server that stands in front of your app.
+- **Row-level security** (48): the database itself decides which rows a user sees.
+- **Runbook** (58): what to do when a certain alert comes.
 - **Saga** (36): steps over several services, each with an "undo".
 - **Serialization** (08): an object → text or bytes.
+- **Service mesh** (59): handles encryption and retries between services.
 - **Sharding** (35): splitting data over several databases.
 - **SLO** (25): your target, for example 99.9% success.
+- **SOLID** (42): five principles for code that is easy to change.
 - **SSE** (31): the server sends updates over normal HTTP.
+- **SSO** (54): one login for many systems.
 - **SSRF** (23): tricking your server into calling an internal address.
 - **Stampede** (18): many requests rebuild the same cache entry together.
+- **State machine** (42): the allowed moves between states, written down.
 - **Stateless** (05, 35): the server keeps nothing between requests.
+- **Strangler fig** (62): replacing an old system piece by piece.
 - **Throughput** (35): requests per second.
 - **TLS** (02): the encryption in HTTPS.
+- **TOTP** (54): the 6-digit code that changes every 30 seconds.
 - **Trace** (25): the path of one request through all services.
 - **Transaction** (16): all changes or none.
 - **TTL** (18): how long something stays valid.
+- **Upsert** (61): insert, or update when it already exists.
+- **VACUUM** (47): makes the space of dead rows usable again.
+- **WAL** (47): the log a database writes before it changes the data.
 - **Webhook** (30): a service calls your URL when something happens.
 - **Worker** (06, 29): a process that serves requests, or one that does background jobs.
 - **XSS** (23): an attacker's script runs in your user's browser.
