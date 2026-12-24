@@ -103,6 +103,8 @@ docker ps ; docker images ; docker system df
 
 Run the [capstone](../../capstone/README.md) with `docker compose up`. Then change one line of code and build again. Which layers were reused?
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-38)
+
 ## Check yourself
 
 1. Why copy `requirements.txt` before the code?
