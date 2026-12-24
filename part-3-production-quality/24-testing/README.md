@@ -94,6 +94,8 @@ See [`shop.py`](shop.py) and [`test_shop.py`](test_shop.py).
 
 Change `>=` to `>` in `shop.py` and run the tests. Does one fail? This is **mutation testing** by hand, and it shows whether your tests are really watching.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-24)
+
 ## Check yourself
 
 1. Coverage is 95% and a bug reached production. How is that possible?
