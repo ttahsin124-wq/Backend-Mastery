@@ -1,5 +1,10 @@
 # 00 · How to use this course
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+প্রতিটি lesson শুধু পড়লে মনে থাকবে না। আগে পড়ো, তারপর `example.py` চালাও, তারপর ফাইল বন্ধ করে **নিজে আবার লেখো**। এই তৃতীয় ধাপটাই আসল শেখা। কিছু ভুলে গেলে ভয় নেই: শব্দের জন্য GLOSSARY, command এর জন্য CHEATSHEET, আর ধারণার জন্য lesson এর শুরুর ছোট box টা দেখো।
+</details>
+
 ## Set up your computer
 
 You need **Python 3.11 or newer** (FastAPI requires it), **Git**, and an editor such as VS Code.
