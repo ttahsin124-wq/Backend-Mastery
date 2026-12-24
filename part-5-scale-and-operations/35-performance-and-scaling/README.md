@@ -86,6 +86,8 @@ Rate limiting, **load shedding** (politely refuse with 503 instead of dying), ba
 
 Load-test your API from lesson 06 with one worker and then with four. Which resource reaches its limit first?
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-35)
+
 ## Check yourself
 
 1. You doubled the number of app servers and it got slower. Why?
