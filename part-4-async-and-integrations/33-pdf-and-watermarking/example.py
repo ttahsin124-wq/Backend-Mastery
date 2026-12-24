@@ -66,7 +66,9 @@ def watermark(pdf: bytes, text: str, password: str | None = None) -> bytes:
     return output.getvalue()
 
 
-invoice = create_invoice(981, [(f"Tea number {number}", 2, 2000 + number) for number in range(1, 45)])
+invoice = create_invoice(
+    981, [(f"Tea number {number}", 2, 2000 + number) for number in range(1, 45)]
+)
 finished = watermark(invoice, "Copy for rahim@example.com", password="rahim-2026")  # noqa: S106
 
 path = Path(__file__).parent / "storage" / "invoice.pdf"
