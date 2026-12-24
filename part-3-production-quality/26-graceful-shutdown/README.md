@@ -73,6 +73,8 @@ You can still be killed at any moment: power failure, out of memory. So graceful
 
 Change the slow request to 5 seconds and set the graceful limit to 1. What does the client see?
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-26)
+
 ## Check yourself
 
 1. Why close the database pool last?
