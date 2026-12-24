@@ -2,6 +2,15 @@
 
 > **In one minute:** Don't make the user wait for slow work. Save a "job" in a queue, answer immediately with `202 Accepted`, and let a separate **worker** do it. Jobs can run twice, so make them **idempotent**.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+User কে দাঁড় করিয়ে রেখে ধীর কাজ করবে না। Laundry তে কাপড় দিলে যেমন একটা রসিদ পাও, তেমনি সাথে সাথে `202 Accepted` দাও, আর আলাদা **worker** পরে কাজটা করুক।
+
+একটা job **দুবার চলতে পারে**: worker কাজ শেষ করল, কিন্তু "শেষ" লেখার আগেই বন্ধ হয়ে গেল। তাই job এমন বানাও যেন দুবার চললেও SMS একবারই যায়।
+
+বারবার ব্যর্থ job আলাদা জায়গায় (**dead-letter queue**) রাখো, যেন কেউ দেখতে পারে।
+</details>
+
 🎥 Video 14
 
 ```mermaid
