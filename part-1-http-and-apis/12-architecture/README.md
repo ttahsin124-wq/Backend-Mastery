@@ -2,6 +2,19 @@
 
 > **In one minute:** Split code by the *reason it changes*. The **controller** knows HTTP. The **service** knows business rules. The **repository** knows the database. **Middleware** does work that every request needs. **Dependency injection** connects them.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+কাজ ভাগ করে দাও:
+
+- **Controller:** শুধু HTTP বোঝে (ওয়েটার)
+- **Service:** ব্যবসার নিয়ম জানে (রাঁধুনি)
+- **Repository:** database এর সাথে কথা বলে (ভাঁড়ার রক্ষক)
+
+পরীক্ষা করার উপায়: service টা কি website ছাড়া একটা সাধারণ script থেকেও চালানো যায়? গেলে ভাগ ঠিক আছে।
+
+**Dependency injection** মানে function নিজে জিনিস বানায় না, চেয়ে নেয়। তাই test এ আসল database এর বদলে নকল দেওয়া যায়।
+</details>
+
 🎥 Video 10
 
 ## The layers
