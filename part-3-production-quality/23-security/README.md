@@ -2,6 +2,15 @@
 
 > **In one minute:** Assume every input is hostile, every key can leak and every dependency can have a hole. Use several layers, so that one mistake isn't a disaster.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+ধরে নাও সব input শত্রুর, সব key একদিন ফাঁস হতে পারে। তাই কয়েক স্তরের সুরক্ষা রাখো, যেন এক ভুলে সব না যায়।
+
+**Injection** এর মূল কথা: data যেন command হয়ে না যায়। **SSRF:** তোমার server কে দিয়ে ভেতরের গোপন ঠিকানা খোলানো। **Rate limit:** একজন যেন মিনিটে হাজার বার চেষ্টা না করতে পারে।
+
+যার যতটুকু দরকার, শুধু ততটুকু অনুমতি দাও। এই পরীক্ষাগুলো শুধু নিজের system এ করবে।
+</details>
+
 🎥 Video 20
 
 ## OWASP Top 10 (2025) in plain words
