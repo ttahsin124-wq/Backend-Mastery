@@ -2,6 +2,15 @@
 
 > **In one minute:** As soon as your data or work lives on two computers, the network between them will fail. **Start with one well-organised application (a modular monolith).** Split only when you have a clear reason, and learn the patterns that keep data correct across the gap.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+দুটো computer এর মাঝের network একদিন ভাঙবেই। তাই প্রথমে **একটাই গোছানো app** (modular monolith) বানাও। স্পষ্ট কারণ ছাড়া microservice করবে না।
+
+**Outbox:** order save হলো, কিন্তু খবর পাঠানোর আগে server বন্ধ হয়ে গেল। সমাধান: order আর খবর দুটোই এক transaction এ database এ লেখো, পরে আলাদা program খবরটা পাঠাবে।
+
+**Saga:** ভ্রমণের plane, hotel, গাড়ি বুক করছ। গাড়ি না পেলে আগের দুটো বাতিল করতে হয়। প্রতিটি ধাপের একটা উল্টো ধাপ থাকে।
+</details>
+
 ## Monolith or microservices?
 
 | | Modular monolith | Microservices |
