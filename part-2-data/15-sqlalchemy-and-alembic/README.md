@@ -98,6 +98,8 @@ On big PostgreSQL tables also use `CREATE INDEX CONCURRENTLY`, because a normal 
 
 Add an `Address` table to the example (one user, many addresses). Then list users with addresses in two queries.
 
+Tried it yourself? → [Solution](../../solutions/15_addresses.py)
+
 ## Check yourself
 
 1. What is N+1 and how do you fix it?
