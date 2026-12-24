@@ -44,6 +44,8 @@ Ask the business: "Is it OK if this is one minute old?" For a product descriptio
 | **Penetration** | Repeated requests for things that don't exist | Cache "not found" briefly |
 | **Avalanche** | Thousands of keys expire in the same second | Add a random amount to each TTL |
 
+**One detail about locks.** The example simply deletes its lock at the end. If the work takes longer than the lock lives, you could delete a lock that already belongs to somebody else. Real code stores a random value in the lock and deletes it only if the value is still its own. `redis-py` does this for you with `cache.lock(...)`.
+
 **And if Redis is down?** The app should be slower, not broken. Catch the error and read the database.
 
 ## Redis can do more
