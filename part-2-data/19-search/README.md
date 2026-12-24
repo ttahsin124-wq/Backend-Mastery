@@ -2,6 +2,15 @@
 
 > **In one minute:** `LIKE '%tea%'` reads every row and can't rank results. Search engines use an **inverted index**: a list that says, for each word, which documents contain it.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+`LIKE '%tea%'` মানে পুরো বই পাতা ধরে ধরে পড়া। Search engine আগে থেকেই একটা তালিকা বানিয়ে রাখে: কোন শব্দ কোন কোন পাতায় আছে। একে বলে **inverted index**।
+
+ফলাফল সাজানোর সময় বিরল শব্দের দাম বেশি, আর ছোট লেখায় মিললে নম্বর বেশি।
+
+শুরুতে PostgreSQL এর search ই যথেষ্ট। Elasticsearch ব্যবহার করলেও আসল data থাকবে PostgreSQL এ, search engine শুধু একটা কপি।
+</details>
+
 🎥 Video 15
 
 ## The inverted index
