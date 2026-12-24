@@ -2,6 +2,15 @@
 
 > **In one minute:** A relational database keeps data in tables, connects the tables with keys, and refuses data that breaks your rules. SQL is how you talk to it. This is the most valuable skill in backend work, so give it the most time.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Database এ data থাকে table এ, আর **foreign key** দিয়ে table গুলো জোড়া থাকে। প্রতিটি তথ্য **একবারই** রাখবে, নাহলে এক জায়গায় বদলে অন্য জায়গায় ভুলে যাবে।
+
+`JOIN` শুধু মিল থাকা সারি দেয়। `LEFT JOIN` বাম দিকের সবাইকে রাখে, মিল না থাকলেও। যেমন যে কিছু কেনেনি তাকেও তালিকায় দেখতে চাইলে `LEFT JOIN`।
+
+**SQL injection** ঠেকাতে value কখনো string এ জোড়া দেবে না, সবসময় parameter হিসেবে পাঠাবে। এই lesson এ সবচেয়ে বেশি সময় দাও।
+</details>
+
 🎥 Video 12
 
 ## Why not just a file?
