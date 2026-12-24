@@ -79,6 +79,8 @@ flowchart LR
 
 Add "Rahim joined" and "Rahim left" messages to the chat.
 
+Tried it yourself? → [Solution](../../solutions/31_joined_left.py)
+
 ## Check yourself
 
 1. An AI answer appears word by word. SSE or WebSocket?
