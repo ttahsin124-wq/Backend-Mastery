@@ -2,6 +2,15 @@
 
 > **In one minute:** Your server is stopped many times, at every deployment. **Graceful shutdown** means: accept no new work, finish what has started, close connections, then exit. Without it, every deployment breaks some users' requests.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+দোকান বন্ধ করার মতো: আগে নতুন customer ঢোকা বন্ধ, ভেতরে যারা আছে তাদের কাজ শেষ, তারপর আলো নিভিয়ে তালা।
+
+**SIGTERM** মানে ভদ্রভাবে "এবার থামো", তুমি গুছিয়ে নিতে পারো। **SIGKILL** মানে সাথে সাথে শেষ, কোনো সুযোগ নেই।
+
+যেভাবে খুলেছ তার **উল্টো ক্রমে** বন্ধ করো। Database আগে বন্ধ করলে চলমান request গুলো ব্যর্থ হবে।
+</details>
+
 🎥 Video 19
 
 ## Signals
