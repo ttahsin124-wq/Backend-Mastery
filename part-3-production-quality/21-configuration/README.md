@@ -75,6 +75,8 @@ A missing password should stop the deployment in the first second, not cause an 
 
 Add `allowed_origins: list[str]` and set it from the environment as JSON: `APP_ALLOWED_ORIGINS='["https://a.com"]'`.
 
+Tried it yourself? → [Solution](../../solutions/21_allowed_origins.py)
+
 ## Check yourself
 
 1. Why is failing at startup better than using a default password?
