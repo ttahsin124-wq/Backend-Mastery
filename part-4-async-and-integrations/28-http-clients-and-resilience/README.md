@@ -77,6 +77,8 @@ If your user waits at most 5 seconds, three calls of 5 seconds each can't fit. T
 
 Support the `Retry-After` header in the retry function.
 
+Tried it yourself? → [Solution](../../solutions/28_retry_after.py)
+
 ## Check yourself
 
 1. `POST /payments` times out. May you retry?
