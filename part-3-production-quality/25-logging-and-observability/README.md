@@ -92,6 +92,8 @@ Prometheus (metrics) + Grafana (dashboards) + Loki (logs) + Tempo (traces), and 
 
 Add a counter `orders_created_total` and a log event for a slow request (over 500 ms).
 
+Tried it yourself? → [Solution](../../solutions/25_slow_requests.py)
+
 ## Check yourself
 
 1. Average response time is fine but users complain. What do you look at?
