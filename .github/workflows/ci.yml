@@ -1,0 +1,46 @@
+# Runs on every push: style, types, all lesson examples, and the project's tests.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: app
+          POSTGRES_DB: test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U app"
+          --health-interval 3s
+          --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Style
+        run: ruff check . && ruff format --check .
+      - name: Types
+        run: mypy
+      - name: Lesson examples
+        run: python scripts/run_examples.py
+      - name: Tests on SQLite
+        run: pytest --cov=capstone/app --cov-branch
+      - name: Tests on PostgreSQL
+        run: pytest capstone
+        env:
+          CERT_TEST_DATABASE_URL: postgresql+psycopg://app:app@localhost:5432/test
