@@ -2,6 +2,13 @@
 
 > **In one minute:** The backend is a program on a computer you control. It receives requests, checks the rules, reads or changes stored data, and sends an answer. It exists because users' phones and browsers can't be trusted, and because everyone needs to share the same data.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+একটা রেস্টুরেন্ট ভাবো। তুমি যেখানে বসে খাও সেটা **frontend**, ওয়েটার হলো **API**, রান্নাঘর হলো **backend**, আর ভাঁড়ার ঘর হলো **database**। কাস্টমার নিজে ভাঁড়ারে ঢোকে না, ওয়েটারকে বলে।
+
+Backend দরকার কারণ user এর ফোন বা browser কে বিশ্বাস করা যায় না, আর সবার data এক জায়গায় থাকতে হয়। প্রায় সব feature এই ছয় ধাপে চলে: request নাও → কে সে দেখো → data ঠিক আছে কিনা দেখো → সিদ্ধান্ত নাও → save করো → উত্তর দাও।
+</details>
+
 🎥 Videos 1–4
 
 ## Think of a restaurant
