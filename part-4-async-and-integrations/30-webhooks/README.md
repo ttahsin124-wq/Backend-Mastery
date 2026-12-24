@@ -63,6 +63,8 @@ Webhooks do get lost. Run a job every hour or night that compares your data with
 
 Write the sending side: a function that signs an event and sends it with the retry function from lesson 28.
 
+Tried it yourself? → [Solution](../../solutions/30_send_webhook.py)
+
 ## Check yourself
 
 1. Why verify the raw bytes and not the parsed JSON?
