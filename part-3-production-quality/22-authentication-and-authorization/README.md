@@ -2,6 +2,17 @@
 
 > **In one minute:** **Authentication** asks "who are you?". **Authorization** asks "are you allowed to do this?". The first happens once per request. The second must happen for **every object** you touch, and forgetting it is the most common serious API bug.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**Authentication:** তুমি কে? (ID card দেখানো)। **Authorization:** এই ঘরে ঢোকার অনুমতি আছে? দুটো আলাদা প্রশ্ন।
+
+Password কখনো সরাসরি রাখবে না, **Argon2 hash** রাখবে। Hash হলো মাংস কিমা করার মতো: কিমা থেকে আর আস্ত মাংসে ফেরা যায় না।
+
+**JWT** একটা খোলা চিঠি যাতে সিল মারা আছে: সবাই পড়তে পারে, কিন্তু বদলালে ধরা পড়ে। তাই ভেতরে গোপন কিছু রাখবে না।
+
+সবচেয়ে সাধারণ ভুল: `/invoices/7` কে `/invoices/8` করলে অন্যের invoice দেখা যাওয়া। **প্রতিটি জিনিসে** মালিক কে তা দেখো।
+</details>
+
 🎥 Video 8
 
 ## Storing passwords
