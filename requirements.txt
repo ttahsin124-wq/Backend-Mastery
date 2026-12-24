@@ -26,6 +26,14 @@ anthropic~=2.25.0
 reportlab~=5.2.0
 pypdf[crypto]~=7.4.2
 
+# Deep dives (part 6)
+strawberry-graphql~=0.349.0     # GraphQL
+grpcio~=1.86.1
+grpcio-tools~=1.86.1
+mcp~=2.4.1                      # Model Context Protocol
+cryptography>=51,<52
+hypothesis~=6.178.0
+
 # Logs, metrics, cache
 structlog~=26.1.0
 prometheus-client~=0.27.0
