@@ -81,6 +81,8 @@ Convert to `Asia/Dhaka` (or the user's zone) only when showing it.
 
 Write a decorator `@retry(times=3)` that calls a function again if it raises `ConnectionError`. You will meet it again in lesson 28.
 
+Tried it yourself? → [Solution](../../solutions/03_retry_decorator.py)
+
 ## Check yourself
 
 1. What is the difference between `x: int | None` and `x: int | None = None`?
