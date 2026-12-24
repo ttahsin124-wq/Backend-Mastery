@@ -2,6 +2,15 @@
 
 > **In one minute:** **Concurrency** is one cook handling several pots: while one boils, he stirs another. **Parallelism** is several cooks. Backends mostly *wait* (for databases, networks), so one cook goes a long way. Heavy calculation needs more cooks.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**Concurrency:** একজন রাঁধুনি, কয়েকটা চুলা। একটা ফুটতে থাকলে অন্যটা নাড়ে। **Parallelism:** কয়েকজন রাঁধুনি।
+
+Database বা network এর জন্য **অপেক্ষা** হলে `async` দারুণ। ভারী **হিসাব** হলে আলাদা process লাগে।
+
+সবচেয়ে বড় ভুল: `async def` এর ভেতরে `time.sleep()` এর মতো আটকে রাখা কাজ। একমাত্র রাঁধুনি একটা চুলার সামনে দাঁড়িয়ে থাকলে বাকি সব পুড়ে যায়, মানে ওই worker এর সব request থেমে যায়।
+</details>
+
 🎥 Video 23
 
 ## First question: waiting or calculating?
