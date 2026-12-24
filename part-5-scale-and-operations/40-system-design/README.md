@@ -95,6 +95,8 @@ An **ADR** (Architecture Decision Record) is half a page: the situation, the opt
 
 Design ticket booking for a train: 100,000 people want 500 seats at 8:00 in the morning. Write one page, then an ADR for your most important choice.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-40)
+
 ## Check yourself
 
 1. Why does the ratio of reads to writes matter so much?
