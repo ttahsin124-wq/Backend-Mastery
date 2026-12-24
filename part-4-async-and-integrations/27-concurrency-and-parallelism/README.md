@@ -78,6 +78,8 @@ When two flows touch the same data, the result can depend on timing. With async 
 
 Download 20 pages one by one and then with a semaphore of 5. Measure both.
 
+Tried it yourself? → [Solution](../../solutions/27_limited_downloads.py)
+
 ## Check yourself
 
 1. You make a report that needs 10 seconds of calculation inside `async def`. What happens to other users? What do you do?
