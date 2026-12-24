@@ -2,6 +2,18 @@
 
 > **In one minute:** Instead of asking "is the payment finished?" every five seconds, you give the payment service a URL and it calls *you*. Because anyone can send a request to that URL, you must **verify the signature**, **answer quickly** and **expect duplicates**.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**Polling** মানে প্রতি ৫ মিনিটে "পার্সেল এসেছে?" জিজ্ঞেস করা। **Webhook** মানে দরজায় bell বাজলে জানা।
+
+কিন্তু যে কেউ bell বাজাতে পারে। তাই:
+
+1. **Signature** মিলিয়ে দেখো আসল লোক কিনা
+2. সময় দেখো, পুরোনো message কিনা
+3. Event এর id মনে রাখো, কারণ একই খবর দুবার আসতে পারে
+4. সাথে সাথে `200` দাও, ভারী কাজ পরে করো
+</details>
+
 🎥 Video 30
 
 | Polling | Webhook |
