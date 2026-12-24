@@ -84,6 +84,8 @@ Don't write to both directly from the request. If the second write fails, they d
 
 Make matches in the title count three times as much as in the body.
 
+Tried it yourself? → [Solution](../../solutions/19_title_boost.py)
+
 ## Check yourself
 
 1. Why is `LIKE '%tea%'` slow even with a normal index?
