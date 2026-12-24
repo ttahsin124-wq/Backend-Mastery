@@ -48,8 +48,10 @@ class UserIn(BaseModel):
         if value == "admin": raise ValueError("reserved")
         return value
 
-UserIn.model_validate(data)             UserIn.model_validate_json(text)
-user.model_dump()                       user.model_dump_json()
+UserIn.model_validate(data)             # dict → object
+UserIn.model_validate_json(text)        # JSON → object
+user.model_dump()                       # object → dict
+user.model_dump_json()                  # object → JSON
 user.model_dump(exclude_unset=True)     # for PATCH
 ConfigDict(from_attributes=True)        # read from database objects
 ```
@@ -84,7 +86,9 @@ select(Job).with_for_update(skip_locked=True)               # lock a row
 
 ```bash
 alembic revision --autogenerate -m "add phone"     # then READ the file
-alembic upgrade head       alembic downgrade -1       alembic history
+alembic upgrade head                                # apply everything
+alembic downgrade -1                                # one step back
+alembic history
 ```
 
 ## SQL
@@ -144,22 +148,35 @@ structlog.contextvars.bind_contextvars(request_id=rid)
 ## Redis
 
 ```
-SET key value EX 60 NX     GET key     DEL key     TTL key
-INCR counter               HSET user:1 name Rahim
-ZADD board 100 rahim       ZREVRANGE board 0 9 WITHSCORES
+SET key value EX 60 NX                 (60 seconds, only if it does not exist)
+GET key
+TTL key
+DEL key
+INCR counter
+HSET user:1 name Rahim
+ZADD board 100 rahim
+ZRANGE board 0 9 REV WITHSCORES        (top ten)
 ```
 
 ## Git
 
 ```bash
-git switch -c feature/x      git add -p      git commit -m "Add x"      git push -u origin feature/x
-git restore file             git revert <hash>             git stash ; git stash pop
+git switch -c feature/x
+git add -p
+git commit -m "Add x"
+git push -u origin feature/x
+git restore file              # throw away changes
+git revert <hash>             # undo a pushed commit
+git stash                     # put work aside
+git stash pop                 # bring it back
 ```
 
 ## Docker
 
 ```bash
-docker compose up --build     docker compose logs -f api     docker compose exec api bash
+docker compose up --build
+docker compose logs -f api
+docker compose exec api bash
 docker compose down           # -v also deletes the data!
 ```
 
