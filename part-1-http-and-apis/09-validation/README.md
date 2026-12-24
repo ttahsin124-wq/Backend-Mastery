@@ -2,6 +2,15 @@
 
 > **In one minute:** Never trust input. Check it at the entrance, clean it, and let only good data go deeper. Then the rest of your code can stay simple.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Validation হলো দরজার নিরাপত্তারক্ষী: খারাপ data ভেতরে ঢুকতেই পারবে না। তাহলে ভেতরের code সহজ থাকে।
+
+চারটা প্রশ্ন করো: ধরন ঠিক? গঠন ঠিক? অর্থ আছে (শেষের তারিখ শুরুর পরে)? এখন অনুমতি আছে (email আগে নেওয়া হয়নি)?
+
+শেষ প্রশ্নটার জন্য database লাগে। দুজন একই মুহূর্তে একই email দিলে code এর check দুজনকেই "খালি আছে" বলতে পারে। তাই আসল পাহারাদার হলো database এর **UNIQUE** নিয়ম।
+</details>
+
 🎥 Video 9
 
 ## Four levels of checking
