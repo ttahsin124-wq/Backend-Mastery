@@ -2,6 +2,13 @@
 
 > **In one minute:** DNS turns a name into an IP address. TCP makes a reliable connection to that address and port. TLS encrypts it. HTTP is the language spoken over it.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+কাউকে ফোন করার মতো ভাবো। প্রথমে নাম দেখে নম্বর খোঁজো (**DNS**), তারপর call করে সংযোগ হয় (**TCP**), তারপর এমন ভাষায় কথা বলো যা অন্য কেউ বুঝবে না (**TLS**), শেষে আসল কথা বলো (**HTTP**)।
+
+IP address হলো বাড়ির ঠিকানা, আর **port** হলো সেই বাড়ির নির্দিষ্ট দরজা। "Connection refused" মানে দরজায় কেউ নেই। "Timeout" মানে কোনো উত্তরই আসেনি।
+</details>
+
 ## The journey of a request
 
 You type `https://api.example.com/users`:
