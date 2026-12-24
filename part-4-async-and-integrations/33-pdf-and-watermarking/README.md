@@ -68,6 +68,8 @@ return Response(pdf, media_type="application/pdf",
 
 Add a QR code that leads to a verify page (`reportlab.graphics.barcode.qr`).
 
+Tried it yourself? → [Solution](../../solutions/33_qr_code.py)
+
 ## Check yourself
 
 1. A customer wants proof that a certificate wasn't edited. Is a watermark enough?
