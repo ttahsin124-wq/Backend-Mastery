@@ -36,13 +36,15 @@ You can add your own signals: a match in the title counts triple, newer is bette
 
 ```sql
 ALTER TABLE products ADD COLUMN search tsvector
-  GENERATED ALWAYS AS (to_tsvector('english', name || ' ' || description)) STORED;
+  GENERATED ALWAYS AS (to_tsvector('english', name || ' ' || coalesce(description, ''))) STORED;
 CREATE INDEX ON products USING gin (search);
 
 SELECT name FROM products
 WHERE search @@ websearch_to_tsquery('english', 'green tea')
 ORDER BY ts_rank(search, websearch_to_tsquery('english', 'green tea')) DESC;
 ```
+
+`coalesce` matters: in SQL, text joined with `NULL` becomes `NULL`, so without it a product with no description could never be found.
 
 For spelling mistakes, add the `pg_trgm` extension. This is enough for a great many apps.
 
