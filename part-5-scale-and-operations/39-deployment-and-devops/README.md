@@ -2,6 +2,15 @@
 
 > **In one minute:** Every change goes the same automatic way: tests → build → release → watch. Small, frequent releases with a quick way back are safer than rare, big ones.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+প্রতিটি বদল একই স্বয়ংক্রিয় পথে যাবে: test → build → release → নজর রাখা। একবারে বড় বদলের চেয়ে ছোট ছোট বদল নিরাপদ, কারণ ভাঙলে কারণ খোঁজা সহজ।
+
+কিছু ভাঙলে **আগে পুরোনো version এ ফিরে যাও**, কারণ খোঁজো পরে। আগুন লাগলে আগে নেভাও, তারপর তদন্ত।
+
+যে backup কখনো ফিরিয়ে এনে দেখোনি, সেটা backup নয়, শুধু আশা।
+</details>
+
 🎥 Video 31
 
 ## CI/CD
