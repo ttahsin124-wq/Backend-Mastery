@@ -94,6 +94,8 @@ The app's database user shouldn't be able to drop tables. The server shouldn't r
 
 Use the checklist on your own API from earlier lessons and fix what you find.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-23)
+
 ## Check yourself
 
 1. Why isn't CORS a protection against `curl`?
