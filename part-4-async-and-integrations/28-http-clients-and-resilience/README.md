@@ -2,6 +2,18 @@
 
 > **In one minute:** Your backend is also a client: of payment, SMS, maps, AI. Other people's services are slow, break and limit you. Every call needs a **timeout**, some need **retries**, and one dying service must not pull yours down.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+অন্যের service ধীর হবে, ভাঙবে, তোমাকে আটকাবে। চারটা সুরক্ষা রাখো:
+
+1. **Timeout:** চিরকাল অপেক্ষা নয়, সবসময় সীমা দাও।
+2. **Retry:** শুধু সাময়িক সমস্যায়, প্রতিবার একটু বেশি অপেক্ষা করে।
+3. **Circuit breaker:** ফিউজের মতো। বারবার ব্যর্থ হলে কিছুক্ষণ চেষ্টাই বন্ধ।
+4. **Fallback:** বিকল্প উত্তর।
+
+Payment এর timeout হলে সাবধান: টাকা হয়তো কাটা হয়ে গেছে। Idempotency key ছাড়া আবার পাঠাবে না।
+</details>
+
 🎥 Video 16
 
 ## HTTPX and HTTPX2
