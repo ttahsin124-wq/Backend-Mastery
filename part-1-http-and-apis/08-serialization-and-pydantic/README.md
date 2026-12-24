@@ -75,6 +75,8 @@ If you use one model for everything, two serious bugs appear:
 
 Create `ProductIn` and `ProductOut` with a `Decimal` price and a `created_at` time. Turn one into JSON and back, and check that the price is exactly the same.
 
+Tried it yourself? → [Solution](../../solutions/08_product_models.py)
+
 ## Check yourself
 
 1. In a PATCH request, how do you tell "not sent" from "sent as null"?
