@@ -68,6 +68,8 @@ The one real mistake is **blocking code inside `async def`**: it freezes every o
 
 Add `PATCH /tasks/{task_id}` that marks a task as done and returns 404 for an unknown id. Try it in `/docs`.
 
+Tried it yourself? → [Solution](../../solutions/06_patch_task.py)
+
 ## Check yourself
 
 1. What would you lose if you had FastAPI but no Uvicorn?
