@@ -2,6 +2,15 @@
 
 > **In one minute:** Nobody becomes excellent by finishing a course. You get there by building things that real people use, keeping them running, and understanding deeply why they broke.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Course শেষ করে কেউ সেরা হয় না। সেরা হয় এমন জিনিস বানিয়ে যা **আসল মানুষ ব্যবহার করে**, আর ভাঙলে কেন ভাঙল তা বুঝে।
+
+অভ্যাস করো: এক ধাপ গভীরে যাও, error message পুরোটা পড়ো, bug ঠিক করার আগে সেটা আবার ঘটিয়ে দেখো, আর কাজ **শেষ** করো।
+
+বিশটা copy করা project এর চেয়ে তিনটা ভালো, চালু project অনেক দামি।
+</details>
+
 ## What each level looks like
 
 | Level | You can |
