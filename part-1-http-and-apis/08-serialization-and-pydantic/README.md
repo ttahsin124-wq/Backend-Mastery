@@ -2,6 +2,13 @@
 
 > **In one minute:** **Serialization** turns an object in memory into text or bytes that can travel. **Deserialization** turns it back. **Pydantic** does both in Python and checks the data on the way in.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Python এর object শুধু তোমার program এর memory তে থাকে, JavaScript সেটা পড়তে পারে না। তাই object কে text এ বদলাতে হয় (**serialization**), আবার text থেকে object এ ফেরাতে হয় (**deserialization**)। যেমন বাসা বদলের সময় আসবাব খুলে box এ ভরা, আর নতুন বাসায় গিয়ে আবার জোড়া লাগানো।
+
+Input আর output এর জন্য **আলাদা model** রাখবে। এক model ব্যবহার করলে password hash বাইরে চলে যেতে পারে, বা কেউ `is_admin: true` পাঠিয়ে দিতে পারে।
+</details>
+
 🎥 Video 7
 
 ## Why is it needed?
