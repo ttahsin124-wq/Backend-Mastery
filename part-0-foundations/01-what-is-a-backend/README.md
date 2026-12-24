@@ -65,6 +65,8 @@ Frameworks change. HTTP, SQL, caching, queues and transactions have been useful 
 
 Open any website, press **F12**, go to the **Network** tab and reload. Pick one request and write down its method, URL, status code and what the response contains.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-01)
+
 ## Check yourself
 
 1. Why must validation happen on the backend even if the frontend already validates?
