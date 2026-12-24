@@ -28,7 +28,9 @@ def job(function):
 
 
 def enqueue(name: str, **payload) -> int:
-    cursor = db.execute("INSERT INTO jobs (name, payload) VALUES (?, ?)", (name, json.dumps(payload)))
+    cursor = db.execute(
+        "INSERT INTO jobs (name, payload) VALUES (?, ?)", (name, json.dumps(payload))
+    )
     return cursor.lastrowid
 
 
