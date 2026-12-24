@@ -65,7 +65,7 @@ def fake_connection() -> Iterator[str]:
 # 5. Generator: one value at a time, so memory stays small
 def read_rows(count: int) -> Iterator[int]:
     for number in range(count):
-        yield number
+        yield number * 2
 
 
 # 6. Async: two waits of 0.1 s together take about 0.1 s, not 0.2 s
@@ -95,7 +95,7 @@ if __name__ == "__main__":
     except ValueError:
         print("the connection was still closed")
 
-    assert sum(read_rows(5)) == 10
+    assert sum(read_rows(5)) == 20
     assert Decimal("0.1") + Decimal("0.2") == Decimal("0.3")
 
     elapsed = asyncio.run(main())
