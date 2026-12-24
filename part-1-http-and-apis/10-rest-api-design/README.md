@@ -94,6 +94,8 @@ In a real system the key goes in a database table with a UNIQUE constraint, save
 
 Design the API for a simple food-delivery app: at least eight endpoints, with status codes for success and for two kinds of failure each.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-10)
+
 ## Check yourself
 
 1. The network fails after `POST /payments`. How can the client retry safely?
