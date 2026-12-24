@@ -64,6 +64,8 @@ Lesson [28](../../part-4-async-and-integrations/28-http-clients-and-resilience/R
 
 Add a `NotOwner` exception to `example.py` that returns 403 without changing the final handler. Then write a test that a random `ZeroDivisionError` never leaks its message.
 
+Tried it yourself? → [Solution](../../solutions/13_not_owner.py)
+
 ## Check yourself
 
 1. The database is down. What should liveness say, and what should readiness say?
