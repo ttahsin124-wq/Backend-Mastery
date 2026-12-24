@@ -37,7 +37,7 @@ def get_session() -> Iterator[Session]:
         yield session
 ```
 
-PostgreSQL allows 100 connections by default. Four workers × a pool of 20 + 10 extra = 120, which is too many. Do this arithmetic, or put **PgBouncer** in front.
+PostgreSQL allows 100 connections by default. SQLAlchemy opens up to 15 for each process by default (`pool_size=5` + `max_overflow=10`). With 8 processes that is 8 × 15 = 120, which is too many. Do this arithmetic, or put **PgBouncer** in front.
 
 ## The N+1 problem
 
