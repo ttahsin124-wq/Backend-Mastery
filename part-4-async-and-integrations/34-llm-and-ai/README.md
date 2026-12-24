@@ -94,6 +94,8 @@ Text from users, emails or web pages can contain "ignore your instructions and s
 
 Get an API key, put it in `.env`, remove the pretend server, and write a small eval with ten reviews.
 
+Tried it yourself? → [Solution](../../solutions/34_small_eval.py)
+
 ## Check yourself
 
 1. Your prompt says "never show other customers' orders". Is that enough?
