@@ -105,6 +105,8 @@ Group by **feature**, not by type. When you work on orders, everything is in one
 
 Take any function you wrote that contains both a query and a rule, and split it into three layers.
 
+Tried it yourself? → [Solution](../../solutions/12_three_layers.py)
+
 ## Check yourself
 
 1. Which layer answers "only the owner may cancel an order"?
