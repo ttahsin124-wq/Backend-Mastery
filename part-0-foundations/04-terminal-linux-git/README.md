@@ -85,6 +85,8 @@ Put `.env` in `.gitignore` before your first commit. If a password or key reache
 
 Create a repository, make a branch, change one line there and a different version of the same line on `main`, then merge. You will get a **conflict**. Resolve it. Do it now while nothing is at stake.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-04)
+
 ## Check yourself
 
 1. What is the difference between `kill` and `kill -9`?
