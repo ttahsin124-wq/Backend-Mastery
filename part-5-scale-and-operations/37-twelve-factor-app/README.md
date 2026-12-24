@@ -2,6 +2,13 @@
 
 > **In one minute:** Twelve rules from the company Heroku that make an application easy to deploy, move and scale. If you've followed this course, you already do most of them.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+এটা app সহজে চালানো আর বড় করার ১২টা নিয়ম। আগের lesson গুলো করে থাকলে বেশিরভাগই তুমি জানো।
+
+সবচেয়ে বেশি ভাঙে এগুলো: server এর নিজের disk এ ফাইল রাখা (দ্বিতীয় server এলেই সমস্যা), server এ ঢুকে সরাসরি code বদলানো (পরের deploy এ মুছে যাবে), আর laptop এ SQLite কিন্তু আসল server এ PostgreSQL ব্যবহার করা।
+</details>
+
 🎥 Video 28 · Original text: [12factor.net](https://12factor.net)
 
 | # | Factor | In plain words | In this course |
