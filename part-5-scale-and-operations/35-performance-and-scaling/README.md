@@ -2,6 +2,15 @@
 
 > **In one minute:** Measure first, then fix the **slowest** thing, then measure again. Most slow backends need a better query, an index or a cache, not more servers.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+আন্দাজে ঠিক করতে যেও না, আগে **মাপো**। সবচেয়ে ধীর জায়গাটা ঠিক করলেই লাভ, অন্য কিছু ঠিক করলে লাভ নেই। চিকন গলার বোতলের পেট বড় করলে পানি তাড়াতাড়ি বের হয় না।
+
+গড় দেখে ভুল বুঝবে না। ৯৫ জনের ৫০ ms আর ৫ জনের ৬ সেকেন্ড লাগলে গড় প্রায় ৩৫০ ms, যা কারোরই আসল অভিজ্ঞতা নয়। তাই **p95** আর **p99** দেখো।
+
+বেশিরভাগ সময় সমাধান হলো ভালো query, index বা cache, নতুন server নয়।
+</details>
+
 🎥 Videos 21–22
 
 ## The words
