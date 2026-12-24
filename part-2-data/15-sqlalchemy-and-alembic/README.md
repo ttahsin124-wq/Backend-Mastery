@@ -2,6 +2,15 @@
 
 > **In one minute:** **SQLAlchemy** lets you work with tables as Python classes. **Alembic** changes your database structure step by step, with every step saved in Git. Learn SQL first: an ORM saves typing, not understanding.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+**SQLAlchemy** দিয়ে table কে Python class এর মতো ব্যবহার করা যায়। **Alembic** হলো database এর জন্য Git: গঠনের প্রতিটি বদল ধাপে ধাপে save থাকে।
+
+**N+1 সমস্যা:** ১০০ জনের বাজার আনতে ১০০ বার দোকানে যাওয়া। `selectinload` মানে এক লিস্ট নিয়ে একবারেই সব আনা।
+
+চালু system এ column এর নাম বদলাতে হলে: আগে নতুনটা যোগ করো, data copy করো, তারপর পুরোনোটা বাদ দাও।
+</details>
+
 ## Three ways to talk to a database
 
 | | Good | Bad |
