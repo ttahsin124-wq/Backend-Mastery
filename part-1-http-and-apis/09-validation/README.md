@@ -73,6 +73,8 @@ Say which field, what is wrong, and what is expected, and return **all** problem
 
 Write a `RegisterIn` model: password at least 12 characters, `password` equals `password_again`, birth date in the past.
 
+Tried it yourself? → [Solution](../../solutions/09_register_model.py)
+
 ## Check yourself
 
 1. Where do you check "this username is free", and what makes it truly safe?
