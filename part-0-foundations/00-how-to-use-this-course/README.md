@@ -33,7 +33,7 @@ You don't need a database server, Redis, Docker or any paid account to run the e
 2. **Read** the lesson.
 3. **Run** `example.py`. Then break it on purpose: change a value, delete a line, predict what happens, and run it again.
 4. **Close the file and rebuild it from memory.** It will feel slow. This is the step that makes you learn.
-5. **Do the exercise.**
+5. **Do the exercise.** Try for at least 30 minutes before you open the [solution](../../solutions/README.md).
 6. **Answer "Check yourself" out loud** before opening the answers.
 7. Write two or three lines in `my-notes.md` in the same folder, in your own words, then commit.
 
