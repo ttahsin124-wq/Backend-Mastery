@@ -108,6 +108,8 @@ db.execute("SELECT * FROM users WHERE email = ?", (email,))     # ✅ value stay
 
 On the example's tables, write queries for: total sales per product; users who never ordered; the most expensive product in each order.
 
+Tried it yourself? → [Solution](../../solutions/14_sql_queries.py)
+
 ## Check yourself
 
 1. Difference between `JOIN` and `LEFT JOIN`?
