@@ -2,6 +2,15 @@
 
 > **In one minute:** Tests let you change code without fear. Test the **behaviour** a user or another program depends on, not the private details inside. A test that never fails when the code is wrong is worth nothing.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+Test থাকলে নির্ভয়ে code বদলানো যায়, কিছু ভাঙলে সাথে সাথে জানা যায়। ভেতরের খুঁটিনাটি নয়, **ফলাফল** পরীক্ষা করো।
+
+**Coverage** বলে কোন লাইন *চলেছে*, ঠিক ফল দিয়েছে কিনা তা বলে না। ১০০% coverage তেও bug থাকতে পারে।
+
+সীমানায় bug বেশি থাকে: ৯৯৯, ১০০০, ১০০১ তিনটাই test করো। SMS বা payment এর জায়গায় নকল (**fake**) দাও। Bug পেলে আগে test লেখো, তারপর ঠিক করো।
+</details>
+
 🎥 Video 27
 
 ## Three sizes
