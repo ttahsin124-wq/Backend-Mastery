@@ -2,6 +2,15 @@
 
 > **In one minute:** HTTP is a conversation in text: the client sends one **request** (method + path + headers + body) and the server sends one **response** (status code + headers + body). HTTP is **stateless**: the server remembers nothing between requests unless you build that yourself.
 
+<details><summary><b>বাংলায় সহজ করে</b></summary>
+
+HTTP হলো চিঠি আদান-প্রদান। Client একটা চিঠি পাঠায় (**request**), server একটা উত্তর দেয় (**response**)। Server আগের চিঠির কথা মনে রাখে না, একে বলে **stateless**।
+
+**Idempotent** মানে একই কাজ পাঁচবার করলেও ফল একবারের মতোই। লিফটের বোতাম বারবার চাপলে লিফট একবারই আসে। কিন্তু "৫০০ টাকা কাটো" পাঁচবার করলে সর্বনাশ।
+
+**401** = তুমি কে জানি না। **403** = তোমাকে চিনি, কিন্তু অনুমতি নেই। **4xx** client এর ভুল, **5xx** server এর ভুল।
+</details>
+
 🎥 Video 5
 
 ## What the messages look like
