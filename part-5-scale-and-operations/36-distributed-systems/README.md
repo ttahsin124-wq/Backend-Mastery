@@ -90,6 +90,8 @@ The network is reliable · latency is zero · bandwidth is infinite · the netwo
 
 Write a saga for booking a trip (flight, hotel, car) where the car fails, and undo the other two.
 
+Tried it yourself? → [Solution](../../solutions/36_trip_saga.py)
+
 ## Check yourself
 
 1. Why does the outbox need idempotent consumers?
