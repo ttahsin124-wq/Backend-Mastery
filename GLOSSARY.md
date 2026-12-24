@@ -1,0 +1,84 @@
+# Glossary
+
+Short meanings of words that appear again and again. The number is the lesson.
+
+- **ACID** (16): four promises of a transaction: atomic, consistent, isolated, durable.
+- **Adapter** (32): your own small interface around somebody else's service.
+- **API** (01): the agreed way for programs to talk to each other.
+- **ASGI** (06): the standard between Python web servers and async frameworks.
+- **Authentication** (22): who are you?
+- **Authorization** (22): are you allowed?
+- **Backoff** (28): waiting longer after each failed try.
+- **Backpressure** (31): slowing down or refusing when the receiver can't keep up.
+- **BOLA / IDOR** (22): seeing someone else's object by changing an id.
+- **Bottleneck** (35): the part that limits everything.
+- **Broker** (29): the program that holds messages between sender and worker.
+- **Cache** (18): a saved answer, used again.
+- **CAP** (17): when the network breaks, choose fresh data or an answer.
+- **CI/CD** (39): testing and releasing automatically.
+- **Circuit breaker** (28): stops calling a service that keeps failing.
+- **Connection pool** (15): open connections that are used again and again.
+- **Container** (38): a running program packed with everything it needs.
+- **CORS** (05): browser rules about which websites may read your API.
+- **CRUD**: create, read, update, delete.
+- **CSRF** (23): another site makes the user's browser act for them.
+- **Cursor** (10): "the last item I saw", used to get the next page.
+- **Dead-letter queue** (29): the place for jobs that keep failing.
+- **Deadlock** (16): two transactions wait for each other forever.
+- **Dependency injection** (12): a function asks for what it needs instead of creating it.
+- **DNS** (02): turns names into IP addresses.
+- **Embedding** (34): text as numbers, so similar meanings are close.
+- **Endpoint**: one method + path of an API.
+- **Event loop** (27): runs many waiting tasks in one thread.
+- **Eventual consistency** (17): copies may differ for a moment, then agree.
+- **Fixture** (24): prepared things for a test.
+- **Foreign key** (14): a column that points to a row in another table.
+- **GIL** (27): lets only one thread run Python code at a time in standard Python.
+- **Graceful shutdown** (26): finish the work, then stop.
+- **gRPC** (36): fast calls between services with a strict schema.
+- **Hash** (22): one-way transformation of data.
+- **HMAC** (30): a signature made with a shared secret.
+- **Idempotent** (05): doing it twice has the same result as doing it once.
+- **Index** (16): makes finding rows fast.
+- **Injection** (23): data that is treated as a command.
+- **Inverted index** (19): word → documents that contain it.
+- **Isolation level** (16): how much a transaction sees of others.
+- **Jitter** (28): randomness added to waiting times.
+- **JWT** (22): a signed token. Everyone can read it, nobody can change it.
+- **Latency** (35): time for one request.
+- **Liveness / readiness** (13): is it alive? / can it take traffic?
+- **Load balancer** (35): spreads requests over servers.
+- **Middleware** (12): code around every request.
+- **Migration** (15): a saved step that changes the database structure.
+- **Mock / fake / stub** (24): replacements used in tests.
+- **N+1** (15): one query for the list and one more for each item.
+- **Normalization** (14): storing each fact once.
+- **Observability** (25): understanding the inside from logs, metrics and traces.
+- **OpenAPI** (11): the standard description of an HTTP API.
+- **ORM** (15): tables as classes.
+- **Outbox** (36): saving a message in the same transaction as the data.
+- **p95** (25): 95% of requests are at least this fast.
+- **Port** (02): a numbered door on a computer.
+- **Presigned URL** (20): a link that allows one action for a short time.
+- **Prompt injection** (34): text that tries to give an AI new instructions.
+- **Race condition** (16, 27): the result depends on who is faster.
+- **RAG** (34): search first, then let the AI answer from what was found.
+- **Rate limit** (23): the most requests allowed in a time.
+- **Replica** (35): a copy of the database for reading.
+- **Reverse proxy** (39): the server that stands in front of your app.
+- **Saga** (36): steps over several services, each with an "undo".
+- **Serialization** (08): an object → text or bytes.
+- **Sharding** (35): splitting data over several databases.
+- **SLO** (25): your target, for example 99.9% success.
+- **SSE** (31): the server sends updates over normal HTTP.
+- **SSRF** (23): tricking your server into calling an internal address.
+- **Stampede** (18): many requests rebuild the same cache entry together.
+- **Stateless** (05, 35): the server keeps nothing between requests.
+- **Throughput** (35): requests per second.
+- **TLS** (02): the encryption in HTTPS.
+- **Trace** (25): the path of one request through all services.
+- **Transaction** (16): all changes or none.
+- **TTL** (18): how long something stays valid.
+- **Webhook** (30): a service calls your URL when something happens.
+- **Worker** (06, 29): a process that serves requests, or one that does background jobs.
+- **XSS** (23): an attacker's script runs in your user's browser.
