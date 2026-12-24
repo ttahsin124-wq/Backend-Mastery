@@ -42,7 +42,12 @@ def is_public_url(url: str) -> bool:
     # DNS answer can change in between, and must check every redirect again.
 
 
-for url in ("https://127.0.0.1/admin", "https://169.254.169.254/", "https://10.0.0.5/", "file:///etc"):
+for url in (
+    "https://127.0.0.1/admin",
+    "https://169.254.169.254/",
+    "https://10.0.0.5/",
+    "file:///etc",
+):
     assert not is_public_url(url)
     print("refused:", url)
 assert is_public_url("https://8.8.8.8/")
