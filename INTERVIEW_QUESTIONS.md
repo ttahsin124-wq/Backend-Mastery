@@ -91,6 +91,41 @@ Queries and indexes, cache, pooling, a bigger machine, replicas (mind the lag), 
 Assume it will happen. Give the model only what this user may access, check permission in code, validate the output, and ask a person before actions that can't be undone. (34)
 </details>
 
+## Deep dives
+
+<details><summary>Why does PostgreSQL need VACUUM?</summary>
+
+An update writes a new version of the row (MVCC), so readers needn't wait. VACUUM makes the space of old versions usable again. Long open transactions stop it, and the table grows. (47)
+</details>
+<details><summary>How do you add a cache server without losing the whole cache?</summary>
+
+Consistent hashing with virtual nodes. Only about 1/n of the keys move, instead of almost all with `hash % n`. (52)
+</details>
+<details><summary>How do you keep the data of many customers apart in one database?</summary>
+
+A `tenant_id` in every table, in the keys and first in the indexes, plus row-level security, so a forgotten `WHERE` isn't a leak. For strong isolation: one database per customer. (48)
+</details>
+<details><summary>REST, GraphQL or gRPC?</summary>
+
+REST for public and simple APIs. GraphQL for many clients with different needs, with cost limits and DataLoaders. gRPC between your own services. (49, 50)
+</details>
+<details><summary>How does Kafka keep the order of events?</summary>
+
+Only inside one partition. Use the same key for everything that must stay in order. (51)
+</details>
+<details><summary>Why store a ledger and not only the balance?</summary>
+
+Every movement stays provable, each transaction sums to zero, and mistakes are found by comparing with the provider. (56)
+</details>
+<details><summary>What is an error budget good for?</summary>
+
+It turns "how reliable?" into a number, and decides between new features and stability. (58)
+</details>
+<details><summary>Which design patterns have you really used?</summary>
+
+Name the *problem* first. For example: an adapter for SMS providers, a strategy for payment fees, a state machine for orders. (42)
+</details>
+
 ## Stories to prepare
 
 - The hardest bug you found, and how
