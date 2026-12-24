@@ -65,6 +65,8 @@ Useful commands: `nslookup example.com`, `ping example.com`, `curl -v https://ex
 
 Run `curl -v https://example.com` and find the DNS, TCP, TLS and HTTP steps in the output.
 
+Tried it yourself? → [Solution](../../solutions/README.md#lesson-02)
+
 ## Check yourself
 
 1. What does a port add to an IP address?
