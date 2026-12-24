@@ -73,6 +73,8 @@ CREATE INDEX ON orders (user_id, created_at DESC);
 
 **Column order matters.** An index on `(user_id, created_at)` helps "orders of user 5, newest first" and "orders of user 5", but usually not "all orders from today". Think of a phone book sorted by surname, then first name.
 
+> **PostgreSQL 18 and newer** can sometimes use such an index even without the first column (a *skip scan*). It helps most when the first column has only a few different values, so still put the column you always filter by first, and check with `EXPLAIN`.
+
 | Type | For |
 |---|---|
 | B-tree (default) | `=`, `<`, `>`, sorting |
@@ -107,7 +109,7 @@ Add optimistic locking to a `documents` table and show that the second of two ed
 <details><summary>Answers</summary>
 
 1. One UPDATE checks and changes the row as a single step while holding its row lock.
-2. Usually not, because the index is sorted by country first.
+2. Not well, because the index is sorted by country first. PostgreSQL 18 may still use it through a skip scan if there are few countries. If you often search by city alone, give city its own index.
 </details>
 
 **Next:** [17 · NoSQL](../17-nosql/README.md)
